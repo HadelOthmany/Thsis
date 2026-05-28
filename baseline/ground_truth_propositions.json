@@ -1,0 +1,9175 @@
+[
+  {
+    "id": 1,
+    "ground_truth_propositions": [
+      {
+        "subject": "cat",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "green",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "young",
+        "polarity": false
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "young",
+        "polarity": false
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "ground_truth_propositions": [
+      {
+        "subject": "cow",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "cow",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "cow",
+        "predicate": "like",
+        "object": "tiger",
+        "polarity": true
+      },
+      {
+        "subject": "tiger",
+        "predicate": "chase",
+        "object": "cow",
+        "polarity": true
+      },
+      {
+        "subject": "tiger",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "tiger",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "tiger",
+        "predicate": "like",
+        "object": "cow",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": false
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "ground_truth_propositions": [
+      {
+        "subject": "bob",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "bob",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "ground_truth_propositions": [
+      {
+        "subject": "charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "charlie",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "erin",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "erin",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "erin",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "gary",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "gary",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "gary",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "ground_truth_propositions": [
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": false
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "young",
+        "polarity": false
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": false
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "gary",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "gary",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "gary",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "ground_truth_propositions": [
+      {
+        "subject": "anne",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "anne",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "anne",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": false
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": false
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": false
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "gary",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "young",
+        "polarity": false
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "green",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "ground_truth_propositions": [
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": false
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "ground_truth_propositions": [
+      {
+        "subject": "bear",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "bear",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "bear",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "ground_truth_propositions": [
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "red",
+        "polarity": false
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": false
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "ground_truth_propositions": [
+      {
+        "subject": "dog",
+        "predicate": "need",
+        "object": "squirrel",
+        "polarity": true
+      },
+      {
+        "subject": "lion",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "squirrel",
+        "predicate": "like",
+        "object": "dog",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "big",
+        "polarity": false
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "red",
+        "polarity": false
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": false
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "ground_truth_propositions": [
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "round",
+        "polarity": false
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": false
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "young",
+        "polarity": false
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": false
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": false
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": false
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "ground_truth_propositions": [
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "ground_truth_propositions": [
+      {
+        "subject": "rabbit",
+        "predicate": "need",
+        "object": "squirrel",
+        "polarity": true
+      },
+      {
+        "subject": "squirrel",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "squirrel",
+        "predicate": "see",
+        "object": "rabbit",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": false
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "ground_truth_propositions": [
+      {
+        "subject": "bald_eagle",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "rabbit",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "someone",
+        "predicate": "eat",
+        "object": "bald",
+        "polarity": false
+      },
+      {
+        "subject": "eagle",
+        "predicate": "chase",
+        "object": "rabbit",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "ground_truth_propositions": [
+      {
+        "subject": "bear",
+        "predicate": "eat",
+        "object": "rabbit",
+        "polarity": true
+      },
+      {
+        "subject": "dog",
+        "predicate": "like",
+        "object": "rabbit",
+        "polarity": true
+      },
+      {
+        "subject": "rabbit",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "tiger",
+        "predicate": "eat",
+        "object": "dog",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "ground_truth_propositions": [
+      {
+        "subject": "cow",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "lion",
+        "predicate": "visit",
+        "object": "mouse",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "it",
+        "predicate": "eat",
+        "object": "mouse",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": false
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "ground_truth_propositions": [
+      {
+        "subject": "cat",
+        "predicate": "need",
+        "object": "dog",
+        "polarity": true
+      },
+      {
+        "subject": "dog",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "dog",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "dog",
+        "predicate": "need",
+        "object": "tiger",
+        "polarity": true
+      },
+      {
+        "subject": "rabbit",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "tiger",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "tiger",
+        "predicate": "need",
+        "object": "cat",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "ground_truth_propositions": [
+      {
+        "subject": "dog",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": false
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": false
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "green",
+        "polarity": false
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": false
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "cold",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "ground_truth_propositions": [
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Charlie",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Harry",
+        "predicate": "be",
+        "object": "white",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "ground_truth_propositions": [
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Anne",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "big",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "nice",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "calm",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "ground_truth_propositions": [
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "respected",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "ground_truth_propositions": [
+      {
+        "subject": "Max",
+        "predicate": "be",
+        "object": "tall",
+        "polarity": true
+      },
+      {
+        "subject": "Max",
+        "predicate": "be",
+        "object": "heavy",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "ground_truth_propositions": [
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "blocked",
+        "polarity": false
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "comfortable",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "fast",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "ground_truth_propositions": [
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "shiny",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "ground_truth_propositions": [
+      {
+        "subject": "Hana",
+        "predicate": "be",
+        "object": "gentle",
+        "polarity": true
+      },
+      {
+        "subject": "Hana",
+        "predicate": "be",
+        "object": "peaceful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "ground_truth_propositions": [
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "patient",
+        "polarity": true
+      },
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "successful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "ground_truth_propositions": [
+      {
+        "subject": "Omar",
+        "predicate": "be",
+        "object": "blocked",
+        "polarity": false
+      },
+      {
+        "subject": "Omar",
+        "predicate": "be",
+        "object": "trusted",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "ground_truth_propositions": [
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "alive",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "useful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mira",
+        "predicate": "be",
+        "object": "honest",
+        "polarity": true
+      },
+      {
+        "subject": "Mira",
+        "predicate": "be",
+        "object": "accepted",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "ground_truth_propositions": [
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "curious",
+        "polarity": true
+      },
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "ready",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sara",
+        "predicate": "be",
+        "object": "blocked",
+        "polarity": false
+      },
+      {
+        "subject": "Sara",
+        "predicate": "be",
+        "object": "productive",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "ground_truth_propositions": [
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "alert",
+        "polarity": true
+      },
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "ground_truth_propositions": [
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "bright",
+        "polarity": true
+      },
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "noticed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "ground_truth_propositions": [
+      {
+        "subject": "Noah",
+        "predicate": "be",
+        "object": "loyal",
+        "polarity": true
+      },
+      {
+        "subject": "Noah",
+        "predicate": "be",
+        "object": "protected",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "ground_truth_propositions": [
+      {
+        "subject": "Iris",
+        "predicate": "be",
+        "object": "silent",
+        "polarity": true
+      },
+      {
+        "subject": "Iris",
+        "predicate": "be",
+        "object": "stable",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "ground_truth_propositions": [
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "blocked",
+        "polarity": false
+      },
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "healthy",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "warm",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "relaxed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "ground_truth_propositions": [
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "wise",
+        "polarity": true
+      },
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "ground_truth_propositions": [
+      {
+        "subject": "Rami",
+        "predicate": "be",
+        "object": "clean",
+        "polarity": true
+      },
+      {
+        "subject": "Rami",
+        "predicate": "be",
+        "object": "approved",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "ground_truth_propositions": [
+      {
+        "subject": "Tara",
+        "predicate": "be",
+        "object": "trained",
+        "polarity": true
+      },
+      {
+        "subject": "Tara",
+        "predicate": "be",
+        "object": "hired",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "ground_truth_propositions": [
+      {
+        "subject": "Jon",
+        "predicate": "be",
+        "object": "blocked",
+        "polarity": false
+      },
+      {
+        "subject": "Jon",
+        "predicate": "be",
+        "object": "invited",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "happy",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "calm",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "ground_truth_propositions": [
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "respected",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "ground_truth_propositions": [
+      {
+        "subject": "Hana",
+        "predicate": "be",
+        "object": "tall",
+        "polarity": true
+      },
+      {
+        "subject": "Hana",
+        "predicate": "be",
+        "object": "heavy",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "ground_truth_propositions": [
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "ground_truth_propositions": [
+      {
+        "subject": "omar",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "omar",
+        "predicate": "be",
+        "object": "warm",
+        "polarity": true
+      },
+      {
+        "subject": "omar",
+        "predicate": "be",
+        "object": "comfortable",
+        "polarity": false
+      },
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "comfortable",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "ground_truth_propositions": [
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "energetic",
+        "polarity": true
+      },
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "fast",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "shiny",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mira",
+        "predicate": "be",
+        "object": "gentle",
+        "polarity": true
+      },
+      {
+        "subject": "Mira",
+        "predicate": "be",
+        "object": "peaceful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "ground_truth_propositions": [
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "patient",
+        "polarity": true
+      },
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "successful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "ground_truth_propositions": [
+      {
+        "subject": "sara",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "adam",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "sara",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": true
+      },
+      {
+        "subject": "sara",
+        "predicate": "be",
+        "object": "trusted",
+        "polarity": false
+      },
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "trusted",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "ground_truth_propositions": [
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "fresh",
+        "polarity": true
+      },
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "alive",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "ground_truth_propositions": [
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "useful",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "ground_truth_propositions": [
+      {
+        "subject": "Noah",
+        "predicate": "be",
+        "object": "honest",
+        "polarity": true
+      },
+      {
+        "subject": "Noah",
+        "predicate": "be",
+        "object": "accepted",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "ground_truth_propositions": [
+      {
+        "subject": "Iris",
+        "predicate": "be",
+        "object": "curious",
+        "polarity": true
+      },
+      {
+        "subject": "Iris",
+        "predicate": "be",
+        "object": "ready",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "ground_truth_propositions": [
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "organized",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "organized",
+        "polarity": true
+      },
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "efficient",
+        "polarity": true
+      },
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "productive",
+        "polarity": false
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "productive",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "alert",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "ground_truth_propositions": [
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "bright",
+        "polarity": true
+      },
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "noticed",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "ground_truth_propositions": [
+      {
+        "subject": "Rami",
+        "predicate": "be",
+        "object": "loyal",
+        "polarity": true
+      },
+      {
+        "subject": "Rami",
+        "predicate": "be",
+        "object": "protected",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "ground_truth_propositions": [
+      {
+        "subject": "Tara",
+        "predicate": "be",
+        "object": "silent",
+        "polarity": true
+      },
+      {
+        "subject": "Tara",
+        "predicate": "be",
+        "object": "stable",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "ground_truth_propositions": [
+      {
+        "subject": "jon",
+        "predicate": "be",
+        "object": "active",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "active",
+        "polarity": true
+      },
+      {
+        "subject": "jon",
+        "predicate": "be",
+        "object": "fit",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "healthy",
+        "polarity": false
+      },
+      {
+        "subject": "jon",
+        "predicate": "be",
+        "object": "healthy",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "warm",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "comfortable",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "relaxed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "ground_truth_propositions": [
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "wise",
+        "polarity": true
+      },
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "ground_truth_propositions": [
+      {
+        "subject": "Max",
+        "predicate": "be",
+        "object": "clean",
+        "polarity": true
+      },
+      {
+        "subject": "Max",
+        "predicate": "be",
+        "object": "approved",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "ground_truth_propositions": [
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "trained",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "hired",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "polite",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "polite",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "liked",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "invited",
+        "polarity": false
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "invited",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "ground_truth_propositions": [
+      {
+        "subject": "y",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "y",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "ground_truth_propositions": [
+      {
+        "subject": "object",
+        "predicate": "be",
+        "object": "typeA",
+        "polarity": true
+      },
+      {
+        "subject": "object",
+        "predicate": "be",
+        "object": "typeB",
+        "polarity": true
+      },
+      {
+        "subject": "object",
+        "predicate": "be",
+        "object": "disposed",
+        "polarity": false
+      },
+      {
+        "subject": "object",
+        "predicate": "be",
+        "object": "retained",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "ground_truth_propositions": [
+      {
+        "subject": "x",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "x",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "ground_truth_propositions": [
+      {
+        "subject": "w",
+        "predicate": "r",
+        "object": "b",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "s",
+        "object": "w",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "ground_truth_propositions": [
+      {
+        "subject": "v",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "v",
+        "predicate": "be",
+        "object": "q",
+        "polarity": true
+      },
+      {
+        "subject": "v",
+        "predicate": "be",
+        "object": "t",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "ground_truth_propositions": [
+      {
+        "subject": "u",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "u",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "ground_truth_propositions": [
+      {
+        "subject": "t",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "t",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "ground_truth_propositions": [
+      {
+        "subject": "s",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "s",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "ground_truth_propositions": [
+      {
+        "subject": "r",
+        "predicate": "r",
+        "object": "b",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "s",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "ground_truth_propositions": [
+      {
+        "subject": "q",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "q",
+        "predicate": "be",
+        "object": "q",
+        "polarity": true
+      },
+      {
+        "subject": "q",
+        "predicate": "be",
+        "object": "t",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "ground_truth_propositions": [
+      {
+        "subject": "p",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "p",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "ground_truth_propositions": [
+      {
+        "subject": "o",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "o",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "ground_truth_propositions": [
+      {
+        "subject": "n",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "n",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "ground_truth_propositions": [
+      {
+        "subject": "m",
+        "predicate": "r",
+        "object": "b",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "s",
+        "object": "m",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "ground_truth_propositions": [
+      {
+        "subject": "l",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "l",
+        "predicate": "be",
+        "object": "q",
+        "polarity": true
+      },
+      {
+        "subject": "l",
+        "predicate": "be",
+        "object": "t",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "ground_truth_propositions": [
+      {
+        "subject": "k",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "k",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "ground_truth_propositions": [
+      {
+        "subject": "j",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "j",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "ground_truth_propositions": [
+      {
+        "subject": "i",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "i",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "ground_truth_propositions": [
+      {
+        "subject": "h",
+        "predicate": "r",
+        "object": "b",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "s",
+        "object": "h",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "ground_truth_propositions": [
+      {
+        "subject": "g",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "g",
+        "predicate": "be",
+        "object": "q",
+        "polarity": true
+      },
+      {
+        "subject": "g",
+        "predicate": "be",
+        "object": "t",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "ground_truth_propositions": [
+      {
+        "subject": "f",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "f",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "ground_truth_propositions": [
+      {
+        "subject": "e",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "e",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "ground_truth_propositions": [
+      {
+        "subject": "d",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "d",
+        "predicate": "be",
+        "object": "r",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "ground_truth_propositions": [
+      {
+        "subject": "c",
+        "predicate": "r",
+        "object": "b",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "s",
+        "object": "c",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "ground_truth_propositions": [
+      {
+        "subject": "b",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "be",
+        "object": "q",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "be",
+        "object": "t",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "ground_truth_propositions": [
+      {
+        "subject": "a",
+        "predicate": "be",
+        "object": "p",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "ground_truth_propositions": [
+      {
+        "subject": "robot",
+        "predicate": "carry",
+        "object": "box",
+        "polarity": true
+      },
+      {
+        "subject": "robot",
+        "predicate": "move",
+        "object": "box",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "ground_truth_propositions": [
+      {
+        "subject": "Adam",
+        "predicate": "know",
+        "object": "Yara",
+        "polarity": true
+      },
+      {
+        "subject": "Yara",
+        "predicate": "know",
+        "object": "Noah",
+        "polarity": true
+      },
+      {
+        "subject": "Adam",
+        "predicate": "contact",
+        "object": "Noah",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "ground_truth_propositions": [
+      {
+        "subject": "bird",
+        "predicate": "spot",
+        "object": "worm",
+        "polarity": true
+      },
+      {
+        "subject": "worm",
+        "predicate": "be",
+        "object": "edible",
+        "polarity": true
+      },
+      {
+        "subject": "bird",
+        "predicate": "eat",
+        "object": "worm",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "ground_truth_propositions": [
+      {
+        "subject": "house",
+        "predicate": "be",
+        "object": "old",
+        "polarity": true
+      },
+      {
+        "subject": "owner",
+        "predicate": "inspect",
+        "object": "house",
+        "polarity": true
+      },
+      {
+        "subject": "owner",
+        "predicate": "fix",
+        "object": "house",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "ground_truth_propositions": [
+      {
+        "subject": "driver",
+        "predicate": "repair",
+        "object": "car",
+        "polarity": true
+      },
+      {
+        "subject": "driver",
+        "predicate": "drive",
+        "object": "car",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "ground_truth_propositions": [
+      {
+        "subject": "engineer",
+        "predicate": "test",
+        "object": "system",
+        "polarity": true
+      },
+      {
+        "subject": "system",
+        "predicate": "be",
+        "object": "ready",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "ground_truth_propositions": [
+      {
+        "subject": "lion",
+        "predicate": "track",
+        "object": "zebra",
+        "polarity": true
+      },
+      {
+        "subject": "zebra",
+        "predicate": "be",
+        "object": "alert",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mira",
+        "predicate": "support",
+        "object": "Omar",
+        "polarity": true
+      },
+      {
+        "subject": "Omar",
+        "predicate": "support",
+        "object": "Sara",
+        "polarity": true
+      },
+      {
+        "subject": "Mira",
+        "predicate": "support",
+        "object": "Sara",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "ground_truth_propositions": [
+      {
+        "subject": "Leo",
+        "predicate": "own",
+        "object": "car",
+        "polarity": true
+      },
+      {
+        "subject": "car",
+        "predicate": "be",
+        "object": "fast",
+        "polarity": true
+      },
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "proud",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "ground_truth_propositions": [
+      {
+        "subject": "cat",
+        "predicate": "see",
+        "object": "mouse",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "small",
+        "polarity": true
+      },
+      {
+        "subject": "mouse",
+        "predicate": "be",
+        "object": "fast",
+        "polarity": true
+      },
+      {
+        "subject": "cat",
+        "predicate": "chase",
+        "object": "mouse",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "ground_truth_propositions": [
+      {
+        "subject": "researcher",
+        "predicate": "use",
+        "object": "dataset",
+        "polarity": true
+      },
+      {
+        "subject": "researcher",
+        "predicate": "validate",
+        "object": "dataset",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "ground_truth_propositions": [
+      {
+        "subject": "buyer",
+        "predicate": "hold",
+        "object": "ticket",
+        "polarity": true
+      },
+      {
+        "subject": "ticket",
+        "predicate": "be",
+        "object": "valid",
+        "polarity": true
+      },
+      {
+        "subject": "buyer",
+        "predicate": "enter",
+        "object": "hall",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "ground_truth_propositions": [
+      {
+        "subject": "chef",
+        "predicate": "prepare",
+        "object": "meal",
+        "polarity": true
+      },
+      {
+        "subject": "shef",
+        "predicate": "serve",
+        "object": "meal",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "ground_truth_propositions": [
+      {
+        "subject": "guard",
+        "predicate": "watch",
+        "object": "door",
+        "polarity": true
+      },
+      {
+        "subject": "guard",
+        "predicate": "lock",
+        "object": "door",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "ground_truth_propositions": [
+      {
+        "subject": "Nora",
+        "predicate": "email",
+        "object": "Sam",
+        "polarity": true
+      },
+      {
+        "subject": "sam",
+        "predicate": "receive",
+        "object": "reply",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "ground_truth_propositions": [
+      {
+        "subject": "doctor",
+        "predicate": "treat",
+        "object": "patient",
+        "polarity": true
+      },
+      {
+        "subject": "patient",
+        "predicate": "be",
+        "object": "registered",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "ground_truth_propositions": [
+      {
+        "subject": "teacher",
+        "predicate": "guide",
+        "object": "student",
+        "polarity": true
+      },
+      {
+        "subject": "guidance",
+        "predicate": "be",
+        "object": "cancelled",
+        "polarity": false
+      },
+      {
+        "subject": "student",
+        "predicate": "pass",
+        "object": "course",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "hardworking",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "help",
+        "object": "Erin",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "succeed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "ground_truth_propositions": [
+      {
+        "subject": "Fiona",
+        "predicate": "see",
+        "object": "ball",
+        "polarity": true
+      },
+      {
+        "subject": "ball",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "catch",
+        "object": "ball",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "ground_truth_propositions": [
+      {
+        "subject": "tiger",
+        "predicate": "like",
+        "object": "cow",
+        "polarity": true
+      },
+      {
+        "subject": "cow",
+        "predicate": "like",
+        "object": "tiger",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "ground_truth_propositions": [
+      {
+        "subject": "Alice",
+        "predicate": "help",
+        "object": "Bob",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "help",
+        "object": "Charlie",
+        "polarity": true
+      },
+      {
+        "subject": "Alice",
+        "predicate": "help",
+        "object": "Charlie",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "ground_truth_propositions": [
+      {
+        "subject": "fox",
+        "predicate": "chase",
+        "object": "rabbit",
+        "polarity": true
+      },
+      {
+        "subject": "rabbit",
+        "predicate": "chase",
+        "object": "mouse",
+        "polarity": true
+      },
+      {
+        "subject": "fox",
+        "predicate": "chase",
+        "object": "mouse",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "ground_truth_propositions": [
+      {
+        "subject": "book",
+        "predicate": "be",
+        "object": "rare",
+        "polarity": true
+      },
+      {
+        "subject": "Max",
+        "predicate": "own",
+        "object": "book",
+        "polarity": true
+      },
+      {
+        "subject": "Max",
+        "predicate": "protect",
+        "object": "book",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "ground_truth_propositions": [
+      {
+        "subject": "Alice",
+        "predicate": "like",
+        "object": "Bob",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "tall",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "patient",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "happy",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "ground_truth_propositions": [
+      {
+        "subject": "dog",
+        "predicate": "chase",
+        "object": "cat",
+        "polarity": true
+      },
+      {
+        "subject": "cat",
+        "predicate": "be",
+        "object": "small",
+        "polarity": true
+      },
+      {
+        "subject": "cat",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": true
+      },
+      {
+        "subject": "cat",
+        "predicate": "fear",
+        "object": "dog",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sara",
+        "predicate": "be",
+        "object": "polite",
+        "polarity": true
+      },
+      {
+        "subject": "Sara",
+        "predicate": "be",
+        "object": "liked",
+        "polarity": true
+      },
+      {
+        "subject": "Sara",
+        "predicate": "be",
+        "object": "invited",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "ground_truth_propositions": [
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "trained",
+        "polarity": true
+      },
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "hired",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "ground_truth_propositions": [
+      {
+        "subject": "mira",
+        "predicate": "be",
+        "object": "clean",
+        "polarity": true
+      },
+      {
+        "subject": "mira",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": true
+      },
+      {
+        "subject": "mira",
+        "predicate": "be",
+        "object": "approved",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "wise",
+        "polarity": true
+      },
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "ground_truth_propositions": [
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "warm",
+        "polarity": true
+      },
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "comfortable",
+        "polarity": true
+      },
+      {
+        "subject": "Nora",
+        "predicate": "be",
+        "object": "relaxed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "ground_truth_propositions": [
+      {
+        "subject": "Omar",
+        "predicate": "be",
+        "object": "active",
+        "polarity": true
+      },
+      {
+        "subject": "Omar",
+        "predicate": "be",
+        "object": "fit",
+        "polarity": true
+      },
+      {
+        "subject": "omar",
+        "predicate": "be",
+        "object": "healthy",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "ground_truth_propositions": [
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "silent",
+        "polarity": true
+      },
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "stable",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "ground_truth_propositions": [
+      {
+        "subject": "hana",
+        "predicate": "be",
+        "object": "loyal",
+        "polarity": true
+      },
+      {
+        "subject": "hana",
+        "predicate": "be",
+        "object": "trusted",
+        "polarity": true
+      },
+      {
+        "subject": "hana",
+        "predicate": "be",
+        "object": "protected",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "ground_truth_propositions": [
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "bright",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "noticed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "ground_truth_propositions": [
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "alert",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "Erin",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "organized",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "efficient",
+        "polarity": true
+      },
+      {
+        "subject": "dave",
+        "predicate": "be",
+        "object": "productive",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "ground_truth_propositions": [
+      {
+        "subject": "fiona",
+        "predicate": "be",
+        "object": "curious",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "ready",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "ground_truth_propositions": [
+      {
+        "subject": "max",
+        "predicate": "be",
+        "object": "honest",
+        "polarity": true
+      },
+      {
+        "subject": "max",
+        "predicate": "be",
+        "object": "trusted",
+        "polarity": true
+      },
+      {
+        "subject": "max",
+        "predicate": "be",
+        "object": "accepted",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "ground_truth_propositions": [
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "useful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "fresh",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "alive",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "ground_truth_propositions": [
+      {
+        "subject": "Jon",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "Jon",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": true
+      },
+      {
+        "subject": "Jon",
+        "predicate": "be",
+        "object": "trusted",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "ground_truth_propositions": [
+      {
+        "subject": "Tara",
+        "predicate": "be",
+        "object": "patient",
+        "polarity": true
+      },
+      {
+        "subject": "Tara",
+        "predicate": "be",
+        "object": "successful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "ground_truth_propositions": [
+      {
+        "subject": "rami",
+        "predicate": "be",
+        "object": "gentle",
+        "polarity": true
+      },
+      {
+        "subject": "rami",
+        "predicate": "be",
+        "object": "calm",
+        "polarity": true
+      },
+      {
+        "subject": "rami",
+        "predicate": "be",
+        "object": "peaceful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "ground_truth_propositions": [
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "shiny",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "energetic",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "fast",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "ground_truth_propositions": [
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "warm",
+        "polarity": true
+      },
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "comfortable",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "ground_truth_propositions": [
+      {
+        "subject": "Iris",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Iris",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 223,
+    "ground_truth_propositions": [
+      {
+        "subject": "noah",
+        "predicate": "be",
+        "object": "tall",
+        "polarity": true
+      },
+      {
+        "subject": "noah",
+        "predicate": "be",
+        "object": "strong",
+        "polarity": true
+      },
+      {
+        "subject": "noah",
+        "predicate": "be",
+        "object": "heavy",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 224,
+    "ground_truth_propositions": [
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "respected",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "ground_truth_propositions": [
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": true
+      },
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "happy",
+        "polarity": true
+      },
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "calm",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 226,
+    "ground_truth_propositions": [
+      {
+        "subject": "Omar",
+        "predicate": "be",
+        "object": "polite",
+        "polarity": true
+      },
+      {
+        "subject": "Omar",
+        "predicate": "be",
+        "object": "tall",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "ground_truth_propositions": [
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "trained",
+        "polarity": true
+      },
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "hired",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 228,
+    "ground_truth_propositions": [
+      {
+        "subject": "Hana",
+        "predicate": "be",
+        "object": "clean",
+        "polarity": true
+      },
+      {
+        "subject": "Hana",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": true
+      },
+      {
+        "subject": "Hana",
+        "predicate": "be",
+        "object": "approved",
+        "polarity": false
+      },
+      {
+        "subject": "Hana",
+        "predicate": "be",
+        "object": "kind",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 229,
+    "ground_truth_propositions": [
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "wise",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 230,
+    "ground_truth_propositions": [
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "active",
+        "polarity": true
+      },
+      {
+        "subject": "Dave",
+        "predicate": "be",
+        "object": "clean",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "ground_truth_propositions": [
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "silent",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 232,
+    "ground_truth_propositions": [
+      {
+        "subject": "Max",
+        "predicate": "be",
+        "object": "loyal",
+        "polarity": true
+      },
+      {
+        "subject": "Max",
+        "predicate": "be",
+        "object": "trusted",
+        "polarity": true
+      },
+      {
+        "subject": "Max",
+        "predicate": "be",
+        "object": "protected",
+        "polarity": false
+      },
+      {
+        "subject": "Max",
+        "predicate": "be",
+        "object": "warm",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 233,
+    "ground_truth_propositions": [
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "bright",
+        "polarity": true
+      },
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "visible",
+        "polarity": true
+      },
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "noticed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 234,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "alert",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "bob",
+        "predicate": "be",
+        "object": "silent",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 235,
+    "ground_truth_propositions": [
+      {
+        "subject": "Jon",
+        "predicate": "be",
+        "object": "organized",
+        "polarity": true
+      },
+      {
+        "subject": "Jon",
+        "predicate": "be",
+        "object": "loyal",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 236,
+    "ground_truth_propositions": [
+      {
+        "subject": "Tara",
+        "predicate": "be",
+        "object": "curious",
+        "polarity": true
+      },
+      {
+        "subject": "Tara",
+        "predicate": "be",
+        "object": "ready",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 237,
+    "ground_truth_propositions": [
+      {
+        "subject": "Rami",
+        "predicate": "be",
+        "object": "honest",
+        "polarity": true
+      },
+      {
+        "subject": "Rami",
+        "predicate": "be",
+        "object": "trusted",
+        "polarity": true
+      },
+      {
+        "subject": "Rami",
+        "predicate": "be",
+        "object": "accepted",
+        "polarity": false
+      },
+      {
+        "subject": "Rami",
+        "predicate": "be",
+        "object": "alert",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 238,
+    "ground_truth_propositions": [
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "rough",
+        "polarity": true
+      },
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "durable",
+        "polarity": true
+      },
+      {
+        "subject": "Evan",
+        "predicate": "be",
+        "object": "useful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "fresh",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "curious",
+        "polarity": true
+      },
+      {
+        "subject": "Mila",
+        "predicate": "be",
+        "object": "alive",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 240,
+    "ground_truth_propositions": [
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "Zain",
+        "predicate": "be",
+        "object": "honest",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 241,
+    "ground_truth_propositions": [
+      {
+        "subject": "Iris",
+        "predicate": "be",
+        "object": "patient",
+        "polarity": true
+      },
+      {
+        "subject": "Iris",
+        "predicate": "be",
+        "object": "successful",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 242,
+    "ground_truth_propositions": [
+      {
+        "subject": "Noah",
+        "predicate": "be",
+        "object": "gentle",
+        "polarity": true
+      },
+      {
+        "subject": "Noah",
+        "predicate": "be",
+        "object": "calm",
+        "polarity": true
+      },
+      {
+        "subject": "Noah",
+        "predicate": "be",
+        "object": "peaceful",
+        "polarity": false
+      },
+      {
+        "subject": "Noah",
+        "predicate": "be",
+        "object": "green",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 243,
+    "ground_truth_propositions": [
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "round",
+        "polarity": true
+      },
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "smooth",
+        "polarity": true
+      },
+      {
+        "subject": "Yara",
+        "predicate": "be",
+        "object": "shiny",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "ground_truth_propositions": [
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "young",
+        "polarity": true
+      },
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "energetic",
+        "polarity": true
+      },
+      {
+        "subject": "Adam",
+        "predicate": "be",
+        "object": "fast",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sara",
+        "predicate": "be",
+        "object": "furry",
+        "polarity": true
+      },
+      {
+        "subject": "Sara",
+        "predicate": "be",
+        "object": "gentle",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 246,
+    "ground_truth_propositions": [
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "quiet",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 247,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mira",
+        "predicate": "be",
+        "object": "tall",
+        "polarity": true
+      },
+      {
+        "subject": "Mira",
+        "predicate": "be",
+        "object": "strong",
+        "polarity": true
+      },
+      {
+        "subject": "Mira",
+        "predicate": "be",
+        "object": "heavy",
+        "polarity": false
+      },
+      {
+        "subject": "Mira",
+        "predicate": "be",
+        "object": "young",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 248,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "smart",
+        "polarity": true
+      },
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "brave",
+        "polarity": true
+      },
+      {
+        "subject": "Sam",
+        "predicate": "be",
+        "object": "respected",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 249,
+    "ground_truth_propositions": [
+      {
+        "subject": "Report_A",
+        "predicate": "be",
+        "object": "archived",
+        "polarity": true
+      },
+      {
+        "subject": "mira",
+        "predicate": "sign",
+        "object": "report_a",
+        "polarity": true
+      },
+      {
+        "subject": "Report_A",
+        "predicate": "be",
+        "object": "verified",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 250,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sensor_K",
+        "predicate": "be",
+        "object": "active",
+        "polarity": true
+      },
+      {
+        "subject": "Sensor_K",
+        "predicate": "be",
+        "object": "overheated",
+        "polarity": true
+      },
+      {
+        "subject": "Sensor_",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": true
+      },
+      {
+        "subject": "Sensor_K",
+        "predicate": "be",
+        "object": "safe",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 251,
+    "ground_truth_propositions": [
+      {
+        "subject": "vase",
+        "predicate": "be",
+        "object": "blue",
+        "polarity": true
+      },
+      {
+        "subject": "vase",
+        "predicate": "be",
+        "object": "young",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 252,
+    "ground_truth_propositions": [
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "registered",
+        "polarity": true
+      },
+      {
+        "subject": "Lina",
+        "predicate": "be",
+        "object": "allowed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 253,
+    "ground_truth_propositions": [
+      {
+        "subject": "Package_Q",
+        "predicate": "be",
+        "object": "scanned",
+        "polarity": true
+      },
+      {
+        "subject": "Package_Q",
+        "predicate": "be",
+        "object": "sealed",
+        "polarity": true
+      },
+      {
+        "subject": "package",
+        "predicate": "be",
+        "object": "rejected",
+        "polarity": true
+      },
+      {
+        "subject": "package",
+        "predicate": "be",
+        "object": "unsealed",
+        "polarity": true
+      },
+      {
+        "subject": "Package_Q",
+        "predicate": "be",
+        "object": "accepted",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 254,
+    "ground_truth_propositions": [
+      {
+        "subject": "Crate_7",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "Crate_7",
+        "predicate": "be",
+        "object": "fragile",
+        "polarity": true
+      },
+      {
+        "subject": "item",
+        "predicate": "be",
+        "object": "non_fragile",
+        "polarity": true
+      },
+      {
+        "subject": "item",
+        "predicate": "be",
+        "object": "green",
+        "polarity": true
+      },
+      {
+        "subject": "robot",
+        "predicate": "move",
+        "object": "item",
+        "polarity": true
+      },
+      {
+        "subject": "robot",
+        "predicate": "move",
+        "object": "Crate_7",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 255,
+    "ground_truth_propositions": [
+      {
+        "subject": "Omar",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "Omar",
+        "predicate": "check",
+        "object": "File",
+        "polarity": true
+      },
+      {
+        "subject": "File",
+        "predicate": "be",
+        "object": "complete",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 256,
+    "ground_truth_propositions": [
+      {
+        "subject": "door_B",
+        "predicate": "be",
+        "object": "locked",
+        "polarity": true
+      },
+      {
+        "subject": "door_B",
+        "predicate": "be",
+        "object": "monitored",
+        "polarity": true
+      },
+      {
+        "subject": "Door_B",
+        "predicate": "be",
+        "object": "secure",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 257,
+    "ground_truth_propositions": [
+      {
+        "subject": "Account_Z",
+        "predicate": "be",
+        "object": "expired",
+        "polarity": true
+      },
+      {
+        "subject": "Account_Z",
+        "predicate": "be",
+        "object": "approved",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 258,
+    "ground_truth_propositions": [
+      {
+        "subject": "Marker_N",
+        "predicate": "be",
+        "object": "red",
+        "polarity": true
+      },
+      {
+        "subject": "Marker_N",
+        "predicate": "be",
+        "object": "logged",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 259,
+    "ground_truth_propositions": [
+      {
+        "subject": "Rex",
+        "predicate": "trained",
+        "object": "sara",
+        "polarity": true
+      },
+      {
+        "subject": "rex",
+        "predicate": "be",
+        "object": "calm",
+        "polarity": true
+      },
+      {
+        "subject": "dog",
+        "predicate": "be",
+        "object": "calm",
+        "polarity": true
+      },
+      {
+        "subject": "dog",
+        "predicate": "trained",
+        "object": "sara",
+        "polarity": false
+      },
+      {
+        "subject": "Rex",
+        "predicate": "be",
+        "object": "allowed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 260,
+    "ground_truth_propositions": [
+      {
+        "subject": "Document_H",
+        "predicate": "be",
+        "object": "draft_only",
+        "polarity": true
+      },
+      {
+        "subject": "Document_H",
+        "predicate": "be",
+        "object": "public",
+        "polarity": true
+      },
+      {
+        "subject": "draft",
+        "predicate": "be",
+        "object": "private",
+        "polarity": true
+      },
+      {
+        "subject": "draft",
+        "predicate": "be",
+        "object": "valid",
+        "polarity": true
+      },
+      {
+        "subject": "Document_H",
+        "predicate": "be",
+        "object": "valid",
+        "polarity": true
+      }
+    ]
+  },
+  {
+    "id": 261,
+    "ground_truth_propositions": [
+      {
+        "subject": "Device_R",
+        "predicate": "be",
+        "object": "charged",
+        "polarity": true
+      },
+      {
+        "subject": "Device_R",
+        "predicate": "be",
+        "object": "disabled",
+        "polarity": false
+      },
+      {
+        "subject": "Device_R",
+        "predicate": "be",
+        "object": "operational",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 262,
+    "ground_truth_propositions": [
+      {
+        "subject": "nora",
+        "predicate": "cleaned",
+        "object": "Room_4",
+        "polarity": true
+      },
+      {
+        "subject": "hallway",
+        "predicate": "be",
+        "object": "inspection",
+        "polarity": false
+      },
+      {
+        "subject": "hallway",
+        "predicate": "be",
+        "object": "opened",
+        "polarity": true
+      },
+      {
+        "subject": "Room_4",
+        "predicate": "be",
+        "object": "opened",
+        "polarity": true
+      },
+      {
+        "subject": "Room_4",
+        "predicate": "be",
+        "object": "inspected",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 263,
+    "ground_truth_propositions": [
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "approved",
+        "polarity": true
+      },
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "assigned",
+        "polarity": true
+      },
+      {
+        "subject": "Alice",
+        "predicate": "be",
+        "object": "scheduled",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 264,
+    "ground_truth_propositions": [
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "trained",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "certified",
+        "polarity": true
+      },
+      {
+        "subject": "Bob",
+        "predicate": "be",
+        "object": "allowed",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 265,
+    "ground_truth_propositions": [
+      {
+        "subject": "carla",
+        "predicate": "start",
+        "object": "process",
+        "polarity": true
+      },
+      {
+        "subject": "audit",
+        "predicate": "record",
+        "object": "token",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 266,
+    "ground_truth_propositions": [
+      {
+        "subject": "server",
+        "predicate": "be",
+        "object": "online",
+        "polarity": true
+      },
+      {
+        "subject": "server",
+        "predicate": "be",
+        "object": "responding",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 267,
+    "ground_truth_propositions": [
+      {
+        "subject": "dana",
+        "predicate": "has",
+        "object": "badge_access",
+        "polarity": true
+      },
+      {
+        "subject": "door_log",
+        "predicate": "contain",
+        "object": "Dana",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 268,
+    "ground_truth_propositions": [
+      {
+        "subject": "robot",
+        "predicate": "hold",
+        "object": "sample",
+        "polarity": true
+      },
+      {
+        "subject": "sample",
+        "predicate": "be",
+        "object": "fragile",
+        "polarity": true
+      },
+      {
+        "subject": "robot",
+        "predicate": "slow",
+        "object": "down",
+        "polarity": false
+      },
+      {
+        "subject": "robot",
+        "predicate": "release",
+        "object": "sample",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 269,
+    "ground_truth_propositions": [
+      {
+        "subject": "erin",
+        "predicate": "send",
+        "object": "request",
+        "polarity": true
+      },
+      {
+        "subject": "request",
+        "predicate": "be",
+        "object": "urgent",
+        "polarity": true
+      },
+      {
+        "subject": "manager",
+        "predicate": "approve",
+        "object": "request",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 270,
+    "ground_truth_propositions": [
+      {
+        "subject": "alarm",
+        "predicate": "be",
+        "object": "armed",
+        "polarity": true
+      },
+      {
+        "subject": "recording",
+        "predicate": "be",
+        "object": "enabled",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 271,
+    "ground_truth_propositions": [
+      {
+        "subject": "Fiona",
+        "predicate": "be",
+        "object": "selected",
+        "polarity": true
+      },
+      {
+        "subject": "Fiona",
+        "predicate": "appear",
+        "object": "on_the_list",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 272,
+    "ground_truth_propositions": [
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "eligible",
+        "polarity": true
+      },
+      {
+        "subject": "Gary",
+        "predicate": "be",
+        "object": "valid_profile",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 273,
+    "ground_truth_propositions": [
+      {
+        "subject": "ticket",
+        "predicate": "be",
+        "object": "valid",
+        "polarity": true
+      },
+      {
+        "subject": "gate",
+        "predicate": "be",
+        "object": "open",
+        "polarity": true
+      },
+      {
+        "subject": "system",
+        "predicate": "print",
+        "object": "receipt",
+        "polarity": true
+      },
+      {
+        "subject": "passenger",
+        "predicate": "may",
+        "object": "board",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 274,
+    "ground_truth_propositions": [
+      {
+        "subject": "Hana",
+        "predicate": "review",
+        "object": "paper",
+        "polarity": true
+      },
+      {
+        "subject": "paper",
+        "predicate": "be",
+        "object": "archived",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 275,
+    "ground_truth_propositions": [
+      {
+        "subject": "switch",
+        "predicate": "be",
+        "object": "on",
+        "polarity": true
+      },
+      {
+        "subject": "bulb",
+        "predicate": "be",
+        "object": "working",
+        "polarity": true
+      },
+      {
+        "subject": "lamp",
+        "predicate": "be",
+        "object": "lit",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 276,
+    "ground_truth_propositions": [
+      {
+        "subject": "Jon",
+        "predicate": "be",
+        "object": "calm",
+        "polarity": true
+      },
+      {
+        "subject": "Jon",
+        "predicate": "submit",
+        "object": "form",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 277,
+    "ground_truth_propositions": [
+      {
+        "subject": "cat",
+        "predicate": "has",
+        "object": "blue_coat",
+        "polarity": true
+      },
+      {
+        "subject": "cat",
+        "predicate": "be",
+        "object": "young",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 278,
+    "ground_truth_propositions": [
+      {
+        "subject": "tom",
+        "predicate": "finish",
+        "object": "training",
+        "polarity": true
+      },
+      {
+        "subject": "Tom",
+        "predicate": "be",
+        "object": "qualified",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 279,
+    "ground_truth_propositions": [
+      {
+        "subject": "Mona",
+        "predicate": "be",
+        "object": "careful",
+        "polarity": true
+      },
+      {
+        "subject": "assistant",
+        "predicate": "be",
+        "object": "unreliable",
+        "polarity": true
+      },
+      {
+        "subject": "Mona",
+        "predicate": "be",
+        "object": "reliable",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 280,
+    "ground_truth_propositions": [
+      {
+        "subject": "Box_Seven",
+        "predicate": "be",
+        "object": "sealed",
+        "polarity": true
+      },
+      {
+        "subject": "box_seven",
+        "predicate": "be",
+        "object": "damaged",
+        "polarity": false
+      },
+      {
+        "subject": "Box_Seven",
+        "predicate": "be",
+        "object": "approved",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "ground_truth_propositions": [
+      {
+        "subject": "patient",
+        "predicate": "treated",
+        "object": "lee",
+        "polarity": true
+      },
+      {
+        "subject": "patient",
+        "predicate": "receive",
+        "object": "follow-up cal",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 282,
+    "ground_truth_propositions": [
+      {
+        "subject": "nina",
+        "predicate": "help",
+        "object": "kai",
+        "polarity": true
+      },
+      {
+        "subject": "Kai",
+        "predicate": "be",
+        "object": "included",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 283,
+    "ground_truth_propositions": [
+      {
+        "subject": "robot",
+        "predicate": "pickup",
+        "object": "package",
+        "polarity": true
+      },
+      {
+        "subject": "robot",
+        "predicate": "be",
+        "object": "left",
+        "polarity": true
+      },
+      {
+        "subject": "robot",
+        "predicate": "scan",
+        "object": "package",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 284,
+    "ground_truth_propositions": [
+      {
+        "subject": "form",
+        "predicate": "be",
+        "object": "submitted_before_noon",
+        "polarity": true
+      },
+      {
+        "subject": "form",
+        "predicate": "be",
+        "object": "reviewed_same_day",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 285,
+    "ground_truth_propositions": [
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "honest",
+        "polarity": true
+      },
+      {
+        "subject": "Leo",
+        "predicate": "be",
+        "object": "tired",
+        "polarity": true
+      },
+      {
+        "subject": "committee",
+        "predicate": "trust",
+        "object": "Leo",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 286,
+    "ground_truth_propositions": [
+      {
+        "subject": "bridge",
+        "predicate": "be",
+        "object": "old",
+        "polarity": true
+      },
+      {
+        "subject": "bridge",
+        "predicate": "be",
+        "object": "inspected",
+        "polarity": true
+      },
+      {
+        "subject": "bridge",
+        "predicate": "be",
+        "object": "repaired",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 287,
+    "ground_truth_propositions": [
+      {
+        "subject": "Sara",
+        "predicate": "unlock",
+        "object": "cabinet",
+        "polarity": true
+      },
+      {
+        "subject": "cabinet",
+        "predicate": "contain",
+        "object": "medicine",
+        "polarity": true
+      },
+      {
+        "subject": "Sara",
+        "predicate": "record",
+        "object": "cabinet",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "ground_truth_propositions": [
+      {
+        "subject": "teacher",
+        "predicate": "guided",
+        "object": "student",
+        "polarity": true
+      },
+      {
+        "subject": "guidance",
+        "predicate": "be",
+        "object": "cancelled",
+        "polarity": false
+      },
+      {
+        "subject": "student",
+        "predicate": "be",
+        "object": "pass",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 289,
+    "ground_truth_propositions": [
+      {
+        "subject": "passport",
+        "predicate": "be",
+        "object": "valid",
+        "polarity": true
+      },
+      {
+        "subject": "passenger",
+        "predicate": "have",
+        "object": "ticket",
+        "polarity": true
+      },
+      {
+        "subject": "passenger",
+        "predicate": "be",
+        "object": "board",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 290,
+    "ground_truth_propositions": [
+      {
+        "subject": "a",
+        "predicate": "be",
+        "object": "P",
+        "polarity": true
+      },
+      {
+        "subject": "a",
+        "predicate": "be",
+        "object": "Q",
+        "polarity": true
+      },
+      {
+        "subject": "a",
+        "predicate": "be",
+        "object": "R",
+        "polarity": false
+      },
+      {
+        "subject": "a",
+        "predicate": "be",
+        "object": "S",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 291,
+    "ground_truth_propositions": [
+      {
+        "subject": "n1",
+        "predicate": "edge",
+        "object": "n2",
+        "polarity": true
+      },
+      {
+        "subject": "n2",
+        "predicate": "edge",
+        "object": "n3",
+        "polarity": true
+      },
+      {
+        "subject": "n1",
+        "predicate": "path",
+        "object": "n3",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 292,
+    "ground_truth_propositions": [
+      {
+        "subject": "obj_7",
+        "predicate": "be",
+        "object": "gamma",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 293,
+    "ground_truth_propositions": [
+      {
+        "subject": "user_1",
+        "predicate": "rel",
+        "object": "file_9",
+        "polarity": true
+      },
+      {
+        "subject": "user_1",
+        "predicate": "logged",
+        "object": "file_9",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 294,
+    "ground_truth_propositions": [
+      {
+        "subject": "A#3",
+        "predicate": "be",
+        "object": "s1",
+        "polarity": true
+      },
+      {
+        "subject": "A#3",
+        "predicate": "be",
+        "object": "accepted",
+        "polarity": true
+      },
+      {
+        "subject": "A#3",
+        "predicate": "transition",
+        "object": "s2",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 295,
+    "ground_truth_propositions": [
+      {
+        "subject": "node[p]",
+        "predicate": "be",
+        "object": "active",
+        "polarity": true
+      },
+      {
+        "subject": "channel[p]",
+        "predicate": "be",
+        "object": "open",
+        "polarity": true
+      },
+      {
+        "subject": "signal[p]",
+        "predicate": "be",
+        "object": "delivered",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 296,
+    "ground_truth_propositions": [
+      {
+        "subject": "u",
+        "predicate": "hold",
+        "object": "k",
+        "polarity": true
+      },
+      {
+        "subject": "u",
+        "predicate": "hold",
+        "object": "M",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 297,
+    "ground_truth_propositions": [
+      {
+        "subject": "a",
+        "predicate": "r",
+        "object": "b",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "r",
+        "object": "c",
+        "polarity": true
+      },
+      {
+        "subject": "a",
+        "predicate": "r",
+        "object": "c",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 298,
+    "ground_truth_propositions": [
+      {
+        "subject": "item_42",
+        "predicate": "tag",
+        "object": "hot",
+        "polarity": true
+      },
+      {
+        "subject": "item_42",
+        "predicate": "tag",
+        "object": "locked",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 299,
+    "ground_truth_propositions": [
+      {
+        "subject": "obj",
+        "predicate": "be",
+        "object": "p1",
+        "polarity": true
+      },
+      {
+        "subject": "obj",
+        "predicate": "be",
+        "object": "p2",
+        "polarity": true
+      },
+      {
+        "subject": "obj",
+        "predicate": "be",
+        "object": "p4",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 300,
+    "ground_truth_propositions": [
+      {
+        "subject": "m",
+        "predicate": "be",
+        "object": "ready",
+        "polarity": true
+      },
+      {
+        "subject": "m",
+        "predicate": "be",
+        "object": "released",
+        "polarity": false
+      }
+    ]
+  },
+  {
+    "id": 301,
+    "ground_truth_propositions": [
+      {
+        "subject": "a",
+        "predicate": "pair",
+        "object": "b",
+        "polarity": true
+      },
+      {
+        "subject": "b",
+        "predicate": "mirror",
+        "object": "a",
+        "polarity": false
+      }
+    ]
+  }
+]

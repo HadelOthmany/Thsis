@@ -1,0 +1,1206 @@
+[
+  {
+    "id": 1,
+    "rules": "∀x: be(x,blue) → be(x,young)"
+  },
+  {
+    "id": 2,
+    "rules": "∀x: be(x,quiet) → be(x,big)"
+  },
+  {
+    "id": 3,
+    "rules": "∀x: (¬be(x,kind) ∧ ¬be(x,round)) → ¬be(x,green)"
+  },
+  {
+    "id": 4,
+    "rules": "∀x: be(x,round) → ¬be(x,kind)"
+  },
+  {
+    "id": 5,
+    "rules": "∀x: ¬be(x,kind) → be(x,quiet)"
+  },
+  {
+    "id": 6,
+    "rules": "∀x: (be(x,kind) ∧ be(x,young)) → ¬be(x,smart)"
+  },
+  {
+    "id": 7,
+    "rules": "∀x,y: (like(x,y) ∧ chase(y,x)) → chase(x,y)"
+  },
+  {
+    "id": 8,
+    "rules": "∀x: be(x,furry) → be(x,smart)\n\n∀x: (be(x,smart) ∧ be(x,red)) → be(x,young)\n\n∀x: be(x,red) → be(x,furry)"
+  },
+  {
+    "id": 9,
+    "rules": "∀x: be(x,white) → be(x,furry)\n\n∀x: be(x,furry) → be(x,big)\n\n∀x: (be(x,red) ∧ be(x,green)) → be(x,furry)\n\n∀x: be(x,green) → be(x,white)\n\n∀x: be(x,kind) → be(x,round)\n\n∀x: be(x,kind) → be(x,red)"
+  },
+  {
+    "id": 10,
+    "rules": "∀x: be(x,big) → be(x,green)\n\n∀x: be(x,round) → be(x,kind)\n\n∀x: (be(x,big) ∧ be(x,green)) → be(x,round)"
+  },
+  {
+    "id": 11,
+    "rules": "∀x: (be(x,cold) ∧ be(x,big)) → be(x,white)"
+  },
+  {
+    "id": 12,
+    "rules": "∀x: (be(x,furry) ∧ be(x,quiet)) → be(x,blue)\n\n∀x: (be(x,cold) ∧ be(x,quiet)) → be(x,furry)\n\n∀x: be(x,red) → be(x,green)"
+  },
+  {
+    "id": 13,
+    "rules": "∀x: be(x,white) → be(x,quiet)\n\n∀x: (be(x,red) ∧ be(x,quiet)) → be(x,kind)"
+  },
+  {
+    "id": 14,
+    "rules": "∀x: (be(x,rough) ∧ be(x,white)) → be(x,green)\n\n∀x: (be(x,kind) ∧ be(x,green)) → be(x,big)"
+  },
+  {
+    "id": 15,
+    "rules": "∀x: be(x,nice) → be(x,furry)\n\n∀x: (be(x,rough) ∧ be(x,nice)) → ¬be(x,blue)"
+  },
+  {
+    "id": 16,
+    "rules": "∀x: (be(x,green) ∧ be(x,red)) → be(x,white)\n\n∀x: (be(x,red) ∧ be(x,young)) → be(x,green)"
+  },
+  {
+    "id": 17,
+    "rules": "∀x: be(x,rough) → be(x,blue)\n\n∀x: be(x,round) → be(x,rough)"
+  },
+  {
+    "id": 18,
+    "rules": "∀x: be(x,rough) → be(x,smart)\n\n∀x: be(x,furry) → be(x,smart)\n\n∀x: (be(x,green) ∧ be(x,young)) → be(x,big)"
+  },
+  {
+    "id": 19,
+    "rules": "∀x: be(x,smart) → be(x,big)\n\n∀x: be(x,big) → be(x,red)"
+  },
+  {
+    "id": 20,
+    "rules": "∀x: be(x,cold) → be(x,quiet)"
+  },
+  {
+    "id": 21,
+    "rules": "∀x: be(x,quiet) → be(x,green)\n\n∀x: be(x,smart) → be(x,cold)\n\n∀x: be(x,round) → be(x,quiet)"
+  },
+  {
+    "id": 22,
+    "rules": "∀x: (be(x,rough) ∧ be(x,kind)) → be(x,nice)"
+  },
+  {
+    "id": 23,
+    "rules": "∀x: be(x,rough) → be(x,blue)\n\n∀x: be(x,green) → ¬be(x,rough)\n\n∀x: (be(x,green) ∧ be(x,rough)) → ¬be(x,nice)"
+  },
+  {
+    "id": 24,
+    "rules": "∀x: be(x,green) → be(x,furry)"
+  },
+  {
+    "id": 25,
+    "rules": "∀x: be(x,kind) → be(x,nice)"
+  },
+  {
+    "id": 26,
+    "rules": "∀x: be(x,round) → be(x,nice)\n\n∀x: be(x,nice) → be(x,green)"
+  },
+  {
+    "id": 27,
+    "rules": "∀x: (be(x,rough) ∧ be(x,big)) → be(x,furry)\n\n∀x: be(x,green) → be(x,rough)"
+  },
+  {
+    "id": 28,
+    "rules": "∀x: (be(x,rough) ∧ be(x,green)) → be(x,kind)"
+  },
+  {
+    "id": 29,
+    "rules": "∀x: (be(x,young) ∧ be(x,furry)) → be(x,green)\n\n∀x: (be(x,furry) ∧ be(x,nice)) → be(x,round)\n\n∀x: be(x,young) → be(x,green)\n\n∀x: be(x,round) → be(x,white)\n\n∀x: (be(x,nice) ∧ be(x,white)) → be(x,furry)\n\n∀x: be(x,young) → be(x,nice)\n\n∀x: (be(x,green) ∧ be(x,young)) → be(x,quiet)\n\n∀x: (be(x,young) ∧ be(x,quiet)) → be(x,white)"
+  },
+  {
+    "id": 30,
+    "rules": "∀x: be(x,blue) → be(x,big)"
+  },
+  {
+    "id": 31,
+    "rules": "∀x: (be(x,red) ∧ be(x,nice)) → be(x,rough)\n\n∀x: be(x,white) → be(x,nice)"
+  },
+  {
+    "id": 32,
+    "rules": "∀x: be(x,quiet) → be(x,cold)\n\n∀x: be(x,red) → be(x,smart)\n\n∀x: be(x,quiet) → be(x,rough)\n\n∀x: be(x,smart) → be(x,red)\n\n∀x: be(x,rough) → be(x,quiet)\n\n∀x: be(x,furry) → be(x,rough)"
+  },
+  {
+    "id": 33,
+    "rules": "∀x: (be(x,round) ∧ be(x,young)) → be(x,blue)"
+  },
+  {
+    "id": 34,
+    "rules": "∀x: (be(x,green) ∧ be(x,white)) → be(x,rough)\n\n∀x: be(x,red) → be(x,green)\n\n∀x: be(x,nice) → be(x,kind)\n\n∀x: be(x,green) → be(x,kind)\n\n∀x: (be(x,big) ∧ be(x,kind)) → be(x,white)\n\n∀x: be(x,kind) → be(x,big)"
+  },
+  {
+    "id": 35,
+    "rules": "∀x: be(x,furry) → be(x,cold)\n\n∀x: be(x,round) → be(x,white)\n\n∀x: (be(x,round) ∧ be(x,green)) → be(x,furry)"
+  },
+  {
+    "id": 36,
+    "rules": "∀x: be(x,round) → be(x,nice)\n\n∀x: be(x,cold) → be(x,smart)\n\n∀x: be(x,kind) → be(x,round)\n\n∀x: be(x,big) → ¬be(x,round)\n\n∀x: (be(x,big) ∧ be(x,smart)) → ¬be(x,nice)\n\n∀x: be(x,nice) → be(x,cold)"
+  },
+  {
+    "id": 37,
+    "rules": "∀x: (be(x,red) ∧ be(x,rough)) → be(x,blue)\n\n∀x: (be(x,rough) ∧ be(x,white)) → be(x,red)"
+  },
+  {
+    "id": 38,
+    "rules": "∀x: be(x,rough) → be(x,furry)"
+  },
+  {
+    "id": 39,
+    "rules": "∀x: be(x,red) → be(x,furry)\n\n∀x: be(x,furry) → be(x,round)\n\n∀x: be(x,round) → be(x,cold)"
+  },
+  {
+    "id": 40,
+    "rules": "∀x: (be(x,white) ∧ be(x,quiet)) → be(x,kind)"
+  },
+  {
+    "id": 41,
+    "rules": "∀x: be(x,big) → be(x,smart)\n\n∀x: be(x,nice) → be(x,big)"
+  },
+  {
+    "id": 42,
+    "rules": "∀x: (be(x,kind) ∧ be(x,red)) → be(x,furry)\n\n∀x: (be(x,cold) ∧ be(x,kind)) → be(x,smart)\n\n∀x: (be(x,cold) ∧ be(x,smart)) → be(x,green)\n\n∀x: be(x,green) → be(x,rough)\n\n∀x: (be(x,red) ∧ be(x,kind)) → be(x,cold)\n\n∀x: be(x,kind) → be(x,cold)"
+  },
+  {
+    "id": 43,
+    "rules": "∀x: be(x,green) → be(x,big)"
+  },
+  {
+    "id": 44,
+    "rules": "∀x: (be(x,kind) ∧ be(x,young)) → be(x,big)\n\n∀x: be(x,nice) → ¬be(x,smart)"
+  },
+  {
+    "id": 45,
+    "rules": "∀x: be(x,cold) → ¬be(x,blue)\n\n∀x: be(x,quiet) → be(x,cold)"
+  },
+  {
+    "id": 46,
+    "rules": "∀x: (be(x,smart) ∧ be(x,round)) → be(x,green)\n\n∀x: be(x,green) → be(x,big)"
+  },
+  {
+    "id": 47,
+    "rules": "∀x: (be(x,big) ∧ be(x,round)) → be(x,smart)"
+  },
+  {
+    "id": 48,
+    "rules": "∀x: (be(x,furry) ∧ be(x,green)) → be(x,smart)\n\n∀x: be(x,rough) → be(x,furry)\n\n∀x: be(x,furry) → be(x,kind)\n\n∀x: be(x,big) → be(x,rough)\n\n∀x: (be(x,smart) ∧ be(x,big)) → be(x,young)\n\n∀x: be(x,rough) → be(x,kind)"
+  },
+  {
+    "id": 49,
+    "rules": "∀x: be(x,white) → be(x,green)\n\n∀x: be(x,green) → be(x,rough)"
+  },
+  {
+    "id": 50,
+    "rules": "∀x: (be(x,cold) ∧ be(x,young)) → be(x,red)"
+  },
+  {
+    "id": 51,
+    "rules": "∀x: (be(x,kind) ∧ be(x,nice)) → ¬be(x,quiet)"
+  },
+  {
+    "id": 52,
+    "rules": "∀x: be(x,kind) → be(x,blue)\n\n∀x: be(x,white) → be(x,young)\n\n∀x: be(x,young) → be(x,round)"
+  },
+  {
+    "id": 53,
+    "rules": "∀x: be(x,green) → be(x,kind)"
+  },
+  {
+    "id": 54,
+    "rules": "∀x: be(x,green) → be(x,red)\n\n∀x: be(x,kind) → be(x,green)"
+  },
+  {
+    "id": 55,
+    "rules": "∀x: be(x,quiet) → be(x,furry)\n\n∀x: be(x,furry) → be(x,blue)"
+  },
+  {
+    "id": 56,
+    "rules": "∀x: be(x,blue) → be(x,kind)"
+  },
+  {
+    "id": 57,
+    "rules": "∀x: (be(x,furry) ∧ be(x,big)) → be(x,quiet)\n\n∀x: be(x,furry) → be(x,rough)\n\n∀x: be(x,rough) → be(x,big)"
+  },
+  {
+    "id": 58,
+    "rules": "∀x: (be(x,smart) ∧ be(x,kind)) → be(x,young)"
+  },
+  {
+    "id": 59,
+    "rules": "∀x: be(x,rough) → be(x,red)\n\n∀x: be(x,cold) → be(x,rough)"
+  },
+  {
+    "id": 60,
+    "rules": "∀x: be(x,cold) → be(x,young)"
+  },
+  {
+    "id": 61,
+    "rules": "∀x: be(x,cold) → be(x,red)"
+  },
+  {
+    "id": 62,
+    "rules": "∀x: be(x,blue) → be(x,smart)\n\n∀x: be(x,smart) → be(x,green)"
+  },
+  {
+    "id": 63,
+    "rules": "∀x: be(x,smart) → be(x,red)\n\n∀x: be(x,young) → be(x,smart)\n\n∀x: be(x,round) → be(x,young)"
+  },
+  {
+    "id": 64,
+    "rules": "∀x: be(x,cold) → be(x,nice)\n\n∀x: be(x,blue) → be(x,nice)"
+  },
+  {
+    "id": 65,
+    "rules": "∀x: (be(x,kind) ∧ be(x,furry)) → be(x,rough)\n\n∀x: be(x,rough) → be(x,furry)"
+  },
+  {
+    "id": 66,
+    "rules": "∀x: be(x,green) → be(x,rough)\n\n∀x: (be(x,rough) ∧ be(x,green)) → be(x,blue)\n\n∀x: (be(x,quiet) ∧ be(x,blue)) → be(x,white)"
+  },
+  {
+    "id": 67,
+    "rules": "∀x: (be(x,red) ∧ ¬be(x,rough)) → be(x,nice)"
+  },
+  {
+    "id": 68,
+    "rules": "∀x: need(x,squirrel) → be(squirrel,nice)"
+  },
+  {
+    "id": 69,
+    "rules": "∀x: (be(x,white) ∧ be(x,smart)) → be(x,young)\n\n∀x: ¬be(x,furry) → be(x,smart)"
+  },
+  {
+    "id": 70,
+    "rules": "∀x: be(x,kind) → be(x,nice)\n\n∀x: (be(x,nice) ∧ be(x,smart)) → ¬be(x,furry)\n\n∀x: be(x,red) → be(x,kind)"
+  },
+  {
+    "id": 71,
+    "rules": "∀x: be(x,smart) → be(x,young)\n\n∀x: be(x,young) → be(x,smart)\n\n∀x: be(x,furry) → be(x,young)\n\n∀x: (be(x,smart) ∧ be(x,kind)) → ¬be(x,blue)\n\n∀x: be(x,blue) → be(x,furry)\n\n∀x: (be(x,young) ∧ ¬be(x,furry)) → be(x,kind)"
+  },
+  {
+    "id": 72,
+    "rules": "∀x: ¬eat(x,bald_eagle) → chase(bald_eagle,rabbit)"
+  },
+  {
+    "id": 73,
+    "rules": "∀x: (be(x,cold) ∧ be(x,green)) → be(x,quiet)\n\n∀x: be(x,blue) → be(x,nice)\n\n∀x: be(x,blue) → be(x,quiet)\n\n∀x: (be(x,red) ∧ be(x,green)) → be(x,cold)\n\n∀x: be(x,rough) → be(x,quiet)\n\n∀x: be(x,blue) → be(x,red)"
+  },
+  {
+    "id": 74,
+    "rules": "∀x: be(x,round) → eat(x,tiger)"
+  },
+  {
+    "id": 75,
+    "rules": "∀x: be(x,quiet) → be(x,blue)\n\n∀x: be(x,red) → be(x,round)"
+  },
+  {
+    "id": 76,
+    "rules": "∀x: (be(x,young) ∧ be(x,big)) → be(x,red)\n\n∀x: be(x,big) → be(x,kind)"
+  },
+  {
+    "id": 77,
+    "rules": "∀x: (be(x,big) ∧ be(x,round)) → be(x,blue)\n\n∀x: be(x,red) → be(x,round)"
+  },
+  {
+    "id": 78,
+    "rules": "∀x: be(x,young) → be(x,blue)\n\n∀x: eat(x,cow) → eat(x,mouse)"
+  },
+  {
+    "id": 79,
+    "rules": "∀x: be(x,green) → be(x,nice)\n\n∀x: be(x,furry) → be(x,green)\n\n∀x: be(x,young) → be(x,cold)\n\n∀x: be(x,cold) → be(x,red)\n\n∀x: be(x,red) → be(x,green)\n\n∀x: (be(x,green) ∧ be(x,cold)) → be(x,quiet)"
+  },
+  {
+    "id": 80,
+    "rules": "∀x: be(x,young) → be(x,blue)"
+  },
+  {
+    "id": 81,
+    "rules": "∀x: (be(x,green) ∧ be(x,red)) → be(x,cold)\n\n∀x: (be(x,green) ∧ be(x,blue)) → be(x,big)\n\n∀x: (be(x,cold) ∧ be(x,nice)) → be(x,blue)\n\n∀x: be(x,nice) → be(x,red)\n\n∀x: (be(x,kind) ∧ be(x,red)) → be(x,nice)\n\n∀x: be(x,big) → be(x,kind)\n\n∀x: be(x,big) → be(x,green)\n\n∀x: (be(x,blue) ∧ be(x,nice)) → be(x,red)\n\n∀x: be(x,green) → be(x,nice)"
+  },
+  {
+    "id": 82,
+    "rules": "∀x: (be(x,rough) ∧ be(x,big)) → be(x,white)\n\n∀x: be(x,big) → be(x,rough)"
+  },
+  {
+    "id": 83,
+    "rules": "∀x: be(x,young) → be(x,furry)\n\n∀x: ¬be(x,furry) → ¬be(x,green)"
+  },
+  {
+    "id": 84,
+    "rules": "∀x: (be(x,kind) ∧ be(x,round)) → be(x,smart)\n\n∀x: be(x,quiet) → be(x,nice)\n\n∀x: (be(x,quiet) ∧ be(x,nice)) → be(x,kind)\n\n∀x: be(x,nice) → be(x,round)\n\n∀x: be(x,quiet) → be(x,kind)\n\n∀x: (be(x,furry) ∧ be(x,quiet)) → be(x,round)\n\n∀x: be(x,furry) → be(x,quiet)\n\n∀x: be(x,kind) → be(x,quiet)"
+  },
+  {
+    "id": 85,
+    "rules": "∀x: be(x,young) → be(x,white)\n\n∀x: (be(x,white) ∧ be(x,round)) → be(x,big)"
+  },
+  {
+    "id": 86,
+    "rules": "∀x: be(x,white) → be(x,round)\n\n∀x: (¬be(x,nice) ∧ ¬be(x,round)) → ¬be(x,white)"
+  },
+  {
+    "id": 87,
+    "rules": "∀x: be(x,furry) → be(x,quiet)\n\n∀x: be(x,green) → be(x,blue)\n\n∀x: (be(x,green) ∧ be(x,blue)) → be(x,furry)"
+  },
+  {
+    "id": 88,
+    "rules": "∀x: be(x,red) → be(x,kind)\n\n∀x: be(x,smart) → be(x,rough)\n\n∀x: (be(x,rough) ∧ be(x,red)) → be(x,kind)\n\n∀x: be(x,smart) → be(x,red)\n\n∀x: be(x,rough) → be(x,smart)\n\n∀x: be(x,red) → be(x,smart)\n\n∀x: (be(x,quiet) ∧ be(x,smart)) → ¬be(x,furry)"
+  },
+  {
+    "id": 89,
+    "rules": "¬like(dog,rabbit) → see(rabbit,dog)"
+  },
+  {
+    "id": 90,
+    "rules": "∀x: be(x,smart) → be(x,rough)\n\n∀x: (be(x,round) ∧ be(x,kind)) → be(x,rough)\n\n∀x: be(x,rough) → be(x,round)"
+  },
+  {
+    "id": 91,
+    "rules": "∀x: be(x,big) → be(x,green)\n\n∀x: be(x,young) → be(x,big)"
+  },
+  {
+    "id": 92,
+    "rules": "∀x: ¬be(x,green) → be(x,rough)\n\n∀x: be(x,blue) → be(x,furry)"
+  },
+  {
+    "id": 93,
+    "rules": "∀x: be(x,kind) → be(x,furry)\n\n∀x: (be(x,green) ∧ be(x,smart)) → be(x,kind)\n\n∀x: be(x,quiet) → be(x,nice)"
+  },
+  {
+    "id": 94,
+    "rules": "∀x: be(x,round) → be(x,green)\n\n∀x: be(x,green) → be(x,red)"
+  },
+  {
+    "id": 95,
+    "rules": "∀x: be(x,rough) → be(x,cold)\n\n∀x: (be(x,round) ∧ be(x,quiet)) → be(x,furry)\n\n∀x: (be(x,cold) ∧ be(x,rough)) → be(x,young)\n\n∀x: (be(x,round) ∧ be(x,furry)) → be(x,rough)\n\n∀x: (be(x,young) ∧ be(x,quiet)) → be(x,round)\n\n∀x: be(x,round) → be(x,cold)\n\n∀x: be(x,young) → be(x,round)\n\n∀x: (be(x,cold) ∧ be(x,nice)) → be(x,furry)"
+  },
+  {
+    "id": 96,
+    "rules": "∀x: be(x,kind) → ¬be(x,cold)\n\n∀x: be(x,cold) → ¬be(x,quiet)\n\n∀x: ¬be(x,green) → be(x,kind)\n\n∀x: be(x,rough) → ¬be(x,white)\n\n∀x: be(x,kind) → ¬be(x,rough)\n\n∀x: be(x,white) → ¬be(x,smart)"
+  },
+  {
+    "id": 97,
+    "rules": "∀x: (be(x,red) ∧ be(x,green)) → be(x,smart)\n\n∀x: (be(x,smart) ∧ be(x,blue)) → be(x,red)\n\n∀x: be(x,red) → be(x,rough)\n\n∀x: be(x,nice) → be(x,green)\n\n∀x: be(x,rough) → be(x,round)\n\n∀x: be(x,round) → be(x,nice)\n\n∀x: (be(x,green) ∧ be(x,blue)) → be(x,red)"
+  },
+  {
+    "id": 98,
+    "rules": "∀x: (be(x,kind) ∧ be(x,quiet)) → be(x,round)"
+  },
+  {
+    "id": 99,
+    "rules": "∀x: (be(x,big) ∧ be(x,rough)) → be(x,furry)\n\n∀x: (be(x,furry) ∧ be(x,nice)) → be(x,big)"
+  },
+  {
+    "id": 100,
+    "rules": "∀x: be(x,kind) → be(x,happy)\n\n∀x: be(x,happy) → be(x,calm)"
+  },
+  {
+    "id": 101,
+    "rules": "∀x: be(x,smart) → be(x,brave)\n\n∀x: be(x,brave) → be(x,respected)"
+  },
+  {
+    "id": 102,
+    "rules": "be(max,tall) → be(max,strong)\n\nbe(max,strong) → be(max,heavy)"
+  },
+  {
+    "id": 103,
+    "rules": "be(fiona,blue) ↔ be(fiona,cold)\n\nbe(fiona,cold) ↔ be(fiona,quiet)"
+  },
+  {
+    "id": 104,
+    "rules": "¬be(dave,blocked) → be(dave,furry)\n\n∀x: be(x,furry) → be(x,warm)\n\n∀x: be(x,warm) → be(x,comfortable)"
+  },
+  {
+    "id": 105,
+    "rules": "∀x: be(x,young) → be(x,energetic)\n\n∀x: be(x,energetic) → be(x,fast)"
+  },
+  {
+    "id": 106,
+    "rules": "∀x: be(x,round) → be(x,smooth)\n\n∀x: be(x,smooth) → be(x,shiny)"
+  },
+  {
+    "id": 107,
+    "rules": "be(hana,gentle) → be(hana,calm)\n\nbe(hana,calm) → be(hana,peaceful)"
+  },
+  {
+    "id": 108,
+    "rules": "be(lina,patient) ↔ be(lina,focused)\n\nbe(lina,focused) ↔ be(lina,successful)"
+  },
+  {
+    "id": 109,
+    "rules": "¬be(omar,blocked) → be(omar,careful)\n\n∀x: be(x,careful) → be(x,safe)\n\n∀x: be(x,safe) → be(x,trusted)"
+  },
+  {
+    "id": 110,
+    "rules": "∀x: be(x,green) → be(x,fresh)\n\n∀x: be(x,fresh) → be(x,alive)"
+  },
+  {
+    "id": 111,
+    "rules": "∀x: be(x,rough) → be(x,durable)\n\n∀x: be(x,durable) → be(x,useful)"
+  },
+  {
+    "id": 112,
+    "rules": "be(mira,honest) → be(mira,trusted)\n\nbe(mira,trusted) → be(mira,accepted)"
+  },
+  {
+    "id": 113,
+    "rules": "be(leo,curious) ↔ be(leo,informed)\n\nbe(leo,informed) ↔ be(leo,ready)"
+  },
+  {
+    "id": 114,
+    "rules": "¬be(sara,blocked) → be(sara,organized)\n\n∀x: be(x,organized) → be(x,efficient)\n\n∀x: be(x,efficient) → be(x,productive)"
+  },
+  {
+    "id": 115,
+    "rules": "∀x: be(x,alert) → be(x,careful)\n\n∀x: be(x,careful) → be(x,safe)"
+  },
+  {
+    "id": 116,
+    "rules": "∀x: be(x,bright) → be(x,visible)\n\n∀x: be(x,visible) → be(x,noticed)"
+  },
+  {
+    "id": 117,
+    "rules": "be(noah,loyal) → be(noah,trusted)\n\nbe(noah,trusted) → be(noah,protected)"
+  },
+  {
+    "id": 118,
+    "rules": "be(iris,silent) ↔ be(iris,calm)\n\nbe(iris,calm) ↔ be(iris,stable)"
+  },
+  {
+    "id": 119,
+    "rules": "¬be(zain,blocked) → be(zain,active)\n\n∀x: be(x,active) → be(x,fit)\n\n∀x: be(x,fit) → be(x,healthy)"
+  },
+  {
+    "id": 120,
+    "rules": "∀x: be(x,warm) → be(x,comfortable)\n\n∀x: be(x,comfortable) → be(x,relaxed)"
+  },
+  {
+    "id": 121,
+    "rules": "∀x: be(x,wise) → be(x,careful)\n\n∀x: be(x,careful) → be(x,safe)"
+  },
+  {
+    "id": 122,
+    "rules": "be(rami,clean) → be(rami,safe)\n\nbe(rami,safe) → be(rami,approved)"
+  },
+  {
+    "id": 123,
+    "rules": "be(tara,trained) ↔ be(tara,skilled)\n\nbe(tara,skilled) ↔ be(tara,hired)"
+  },
+  {
+    "id": 124,
+    "rules": "¬be(jon,blocked) → be(jon,polite)\n\n∀x: be(x,polite) → be(x,liked)\n\n∀x: be(x,liked) → be(x,invited)"
+  },
+  {
+    "id": 125,
+    "rules": "∀x: (be(x,kind) ∧ be(x,happy)) → be(x,calm)"
+  },
+  {
+    "id": 126,
+    "rules": "∀x: be(x,smart) → ¬be(x,respected)"
+  },
+  {
+    "id": 127,
+    "rules": "∀x: be(x,tall) → be(x,strong)\n\n∀x: be(x,strong) → be(x,heavy)"
+  },
+  {
+    "id": 128,
+    "rules": "∀x: be(x,blue) → be(x,cold)\n\n∀x: be(x,cold) → be(x,quiet)"
+  },
+  {
+    "id": 129,
+    "rules": "∀x: (be(x,furry) ∧ be(x,warm)) → be(x,comfortable)"
+  },
+  {
+    "id": 130,
+    "rules": "∀x: (be(x,young) ∧ be(x,energetic)) → be(x,fast)"
+  },
+  {
+    "id": 131,
+    "rules": "∀x: be(x,round) → ¬be(x,shiny)"
+  },
+  {
+    "id": 132,
+    "rules": "∀x: be(x,gentle) → be(x,calm)\n\n∀x: be(x,calm) → be(x,peaceful)"
+  },
+  {
+    "id": 133,
+    "rules": "∀x: be(x,patient) → be(x,focused)\n\n∀x: be(x,focused) → be(x,successful)"
+  },
+  {
+    "id": 134,
+    "rules": "∀x: (be(x,careful) ∧ be(x,safe)) → be(x,trusted)"
+  },
+  {
+    "id": 135,
+    "rules": "∀x: (be(x,green) ∧ be(x,fresh)) → be(x,alive)"
+  },
+  {
+    "id": 136,
+    "rules": "∀x: be(x,rough) → ¬be(x,useful)"
+  },
+  {
+    "id": 137,
+    "rules": "∀x: be(x,honest) → be(x,trusted)\n\n∀x: be(x,trusted) → be(x,accepted)"
+  },
+  {
+    "id": 138,
+    "rules": "∀x: be(x,curious) → be(x,informed)\n\n∀x: be(x,informed) → be(x,ready)"
+  },
+  {
+    "id": 139,
+    "rules": "∀x: (be(x,organized) ∧ be(x,efficient)) → be(x,productive)"
+  },
+  {
+    "id": 140,
+    "rules": "∀x: (be(x,alert) ∧ be(x,careful)) → be(x,safe)"
+  },
+  {
+    "id": 141,
+    "rules": "∀x: be(x,bright) → ¬be(x,noticed)"
+  },
+  {
+    "id": 142,
+    "rules": "∀x: be(x,loyal) → be(x,trusted)\n\n∀x: be(x,trusted) → be(x,protected)"
+  },
+  {
+    "id": 143,
+    "rules": "∀x: be(x,silent) → be(x,calm)\n\n∀x: be(x,calm) → be(x,stable)"
+  },
+  {
+    "id": 144,
+    "rules": "∀x: (be(x,active) ∧ be(x,fit)) → be(x,healthy)"
+  },
+  {
+    "id": 145,
+    "rules": "∀x: (be(x,warm) ∧ be(x,comfortable)) → be(x,relaxed)"
+  },
+  {
+    "id": 146,
+    "rules": "∀x: be(x,wise) → ¬be(x,safe)"
+  },
+  {
+    "id": 147,
+    "rules": "∀x: be(x,clean) → be(x,safe)\n\n∀x: be(x,safe) → be(x,approved)"
+  },
+  {
+    "id": 148,
+    "rules": "∀x: be(x,trained) → be(x,skilled)\n\n∀x: be(x,skilled) → be(x,hired)"
+  },
+  {
+    "id": 149,
+    "rules": "∀x: (be(x,polite) ∧ be(x,liked)) → be(x,invited)"
+  },
+  {
+    "id": 150,
+    "rules": "∀x: be(x,p) ↔ be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 151,
+    "rules": "∀x: (be(x,typeA) ∧ be(x,typeB)) → (be(x,disposed) ∨ be(x,retained))"
+  },
+  {
+    "id": 152,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 153,
+    "rules": "∀x,y: r(x,y) → s(y,x)"
+  },
+  {
+    "id": 154,
+    "rules": "∀x: (be(x,p) ∧ be(x,q)) → (be(x,s) ∧ be(x,t))"
+  },
+  {
+    "id": 155,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 156,
+    "rules": "∀x: be(x,p) ↔ be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 157,
+    "rules": "be(t,p) ∧ ¬be(t,r) ∧\n(be(t,D156+E158"
+  },
+  {
+    "id": 158,
+    "rules": "∀x,y: r(x,y) → s(y,x)"
+  },
+  {
+    "id": 159,
+    "rules": "∀x: (be(x,p) ∧ be(x,q)) → (be(x,s) ∧ be(x,t))"
+  },
+  {
+    "id": 160,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 161,
+    "rules": "∀x: be(x,p) ↔ be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 162,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 163,
+    "rules": "∀x,y: r(x,y) → s(y,x)"
+  },
+  {
+    "id": 164,
+    "rules": "∀x: (be(x,p) ∧ be(x,q)) → (be(x,s) ∧ be(x,t))"
+  },
+  {
+    "id": 165,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 166,
+    "rules": "∀x: be(x,p) ↔ be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 167,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 168,
+    "rules": "∀x,y: r(x,y) → s(y,x)"
+  },
+  {
+    "id": 169,
+    "rules": "∀x: (be(x,p) ∧ be(x,q)) → (be(x,s) ∧ be(x,t))"
+  },
+  {
+    "id": 170,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 171,
+    "rules": "∀x: be(x,p) ↔ be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 172,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 173,
+    "rules": "∀x,y: r(x,y) → s(y,x)"
+  },
+  {
+    "id": 174,
+    "rules": "∀x: (be(x,p) ∧ be(x,q)) → (be(x,s) ∧ be(x,t))"
+  },
+  {
+    "id": 175,
+    "rules": "∀x: be(x,p) → be(x,q)\n\n∀x: be(x,q) → be(x,r)"
+  },
+  {
+    "id": 176,
+    "rules": "∀x,y: carry(x,y) → move(x,y)"
+  },
+  {
+    "id": 177,
+    "rules": "∀x,y,z: (know(x,y) ∧ know(y,z)) → contact(x,z)"
+  },
+  {
+    "id": 178,
+    "rules": "∀x,y: (spot(x,y) ∧ be(y,edible)) → eat(x,y)"
+  },
+  {
+    "id": 179,
+    "rules": "∀x,y: (inspect(x,y) ∧ be(y,old)) → fix(x,y)"
+  },
+  {
+    "id": 180,
+    "rules": "∀x,y: repair(x,y) → drive(x,y)"
+  },
+  {
+    "id": 181,
+    "rules": "∀x,y: test(x,y) ↔ be(y,ready)"
+  },
+  {
+    "id": 182,
+    "rules": "∀x: track(lion,x) → be(x,alert)"
+  },
+  {
+    "id": 183,
+    "rules": "∀x,y,z: (support(x,y) ∧ support(y,z)) → support(x,z)"
+  },
+  {
+    "id": 184,
+    "rules": "∀x: (own(leo,x) ∧ be(x,fast)) → be(leo,proud)"
+  },
+  {
+    "id": 185,
+    "rules": "∀x: see(cat,x) → chase(cat,x)"
+  },
+  {
+    "id": 186,
+    "rules": "∀x,y: use(x,y) → validate(x,y)"
+  },
+  {
+    "id": 187,
+    "rules": "∀x,y: (hold(x,y) ∧ be(y,valid)) → enter(x,hall)"
+  },
+  {
+    "id": 188,
+    "rules": "∀x,y: prepare(x,y) → serve(x,y)"
+  },
+  {
+    "id": 189,
+    "rules": "∀x,y: watch(x,y) → lock(x,y)"
+  },
+  {
+    "id": 190,
+    "rules": "∀x: email(nora,x) → receive(x,reply)"
+  },
+  {
+    "id": 191,
+    "rules": "∀x,y: treat(x,y) → be(y,registered)"
+  },
+  {
+    "id": 192,
+    "rules": "∀x: (guide(teacher,x) ∧ ¬be(guidance,cancelled)) → pass(x,course)"
+  },
+  {
+    "id": 193,
+    "rules": "∀x,y: (help(x,y) ∧ be(y,hardworking)) → be(y,succeed)"
+  },
+  {
+    "id": 194,
+    "rules": "∀x,y: (see(x,y) ∧ be(y,red)) → catch(x,y)"
+  },
+  {
+    "id": 195,
+    "rules": "∀x,y: like(x,y) ↔ like(y,x)"
+  },
+  {
+    "id": 196,
+    "rules": "∀x,y,z: (help(x,y) ∧ help(y,z)) → help(x,z)"
+  },
+  {
+    "id": 197,
+    "rules": "∀x,y,z: (chase(x,y) ∧ chase(y,z)) → chase(x,z)"
+  },
+  {
+    "id": 198,
+    "rules": "∀x: (own(max,x) ∧ be(x,rare)) → protect(max,x)"
+  },
+  {
+    "id": 199,
+    "rules": "∀x: like(alice,x) → be(x,happy)"
+  },
+  {
+    "id": 200,
+    "rules": "∀x: chase(dog,x) → fear(x,dog)"
+  },
+  {
+    "id": 201,
+    "rules": "∀x: (be(x,polite) ∧ be(x,liked)) → be(x,invited)"
+  },
+  {
+    "id": 202,
+    "rules": "∀x: be(x,trained) → be(x,skilled)\n\n∀x: be(x,skilled) → be(x,hired)"
+  },
+  {
+    "id": 203,
+    "rules": "∀x: (be(x,clean) ∧ be(x,safe)) → be(x,approved)"
+  },
+  {
+    "id": 204,
+    "rules": "∀x: be(x,wise) → be(x,careful)\n\n∀x: be(x,careful) → be(x,safe)"
+  },
+  {
+    "id": 205,
+    "rules": "∀x: (be(x,warm) ∧ be(x,comfortable)) → be(x,relaxed)"
+  },
+  {
+    "id": 206,
+    "rules": "∀x: (be(x,active) ∧ be(x,fit)) → be(x,healthy)"
+  },
+  {
+    "id": 207,
+    "rules": "∀x: be(x,silent) → be(x,calm)\n\n∀x: be(x,calm) → be(x,stable)"
+  },
+  {
+    "id": 208,
+    "rules": "∀x: (be(x,loyal) ∧ be(x,trusted)) → be(x,protected)"
+  },
+  {
+    "id": 209,
+    "rules": "∀x: be(x,bright) → be(x,visible)\n\n∀x: be(x,visible) → be(x,noticed)"
+  },
+  {
+    "id": 210,
+    "rules": "∀x: (be(x,alert) ∧ be(x,careful)) → be(x,safe)"
+  },
+  {
+    "id": 211,
+    "rules": "∀x: (be(x,organized) ∧ be(x,efficient)) → be(x,productive)"
+  },
+  {
+    "id": 212,
+    "rules": "∀x: be(x,curious) → be(x,informed)\n\n∀x: be(x,informed) → be(x,ready)"
+  },
+  {
+    "id": 213,
+    "rules": "∀x: (be(x,honest) ∧ be(x,trusted)) → be(x,accepted)"
+  },
+  {
+    "id": 214,
+    "rules": "∀x: be(x,rough) → be(x,durable)\n\n∀x: be(x,durable) → be(x,useful)"
+  },
+  {
+    "id": 215,
+    "rules": "∀x: (be(x,green) ∧ be(x,fresh)) → be(x,alive)"
+  },
+  {
+    "id": 216,
+    "rules": "∀x: (be(x,careful) ∧ be(x,safe)) → be(x,trusted)"
+  },
+  {
+    "id": 217,
+    "rules": "∀x: be(x,patient) → be(x,focused)\n\n∀x: be(x,focused) → be(x,successful)"
+  },
+  {
+    "id": 218,
+    "rules": "∀x: (be(x,gentle) ∧ be(x,calm)) → be(x,peaceful)"
+  },
+  {
+    "id": 219,
+    "rules": "∀x: be(x,round) → be(x,smooth)\n\n∀x: be(x,smooth) → be(x,shiny)"
+  },
+  {
+    "id": 220,
+    "rules": "∀x: (be(x,young) ∧ be(x,energetic)) → be(x,fast)"
+  },
+  {
+    "id": 221,
+    "rules": "∀x: (be(x,furry) ∧ be(x,warm)) → be(x,comfortable)"
+  },
+  {
+    "id": 222,
+    "rules": "∀x: be(x,blue) → be(x,cold)\n\n∀x: be(x,cold) → be(x,quiet)"
+  },
+  {
+    "id": 223,
+    "rules": "∀x: (be(x,tall) ∧ be(x,strong)) → be(x,heavy)"
+  },
+  {
+    "id": 224,
+    "rules": "∀x: be(x,smart) → be(x,brave)\n\n∀x: be(x,brave) → be(x,respected)"
+  },
+  {
+    "id": 225,
+    "rules": "∀x: (be(x,kind) ∧ be(x,happy)) → be(x,calm)"
+  },
+  {
+    "id": 226,
+    "rules": "∀x: be(x,polite) → be(x,liked)\n\n∀x: be(x,liked) → be(x,invited)\n\n∀x: be(x,invited) → be(x,tall)"
+  },
+  {
+    "id": 227,
+    "rules": "∀x: be(x,trained) → be(x,skilled)\n\n∀x: be(x,skilled) → be(x,trained)\n\n∀x: be(x,skilled) → be(x,hired)"
+  },
+  {
+    "id": 228,
+    "rules": "∀x: (be(x,clean) ∧ be(x,safe)) → (be(x,approved) ∨ be(x,kind))"
+  },
+  {
+    "id": 229,
+    "rules": "∀x: (be(x,wise) ∧ be(x,careful)) → (be(x,safe) ∧ be(x,polite))"
+  },
+  {
+    "id": 230,
+    "rules": "∀x: be(x,active) → be(x,fit)\n\n∀x: be(x,fit) → be(x,healthy)\n\n∀x: be(x,healthy) → be(x,clean)"
+  },
+  {
+    "id": 231,
+    "rules": "∀x: be(x,silent) → be(x,calm)\n\n∀x: be(x,calm) → be(x,silent)\n\n∀x: be(x,calm) → be(x,stable)"
+  },
+  {
+    "id": 232,
+    "rules": "∀x: (be(x,loyal) ∧ be(x,trusted)) → (be(x,protected) ∨ be(x,warm))"
+  },
+  {
+    "id": 233,
+    "rules": "∀x: (be(x,bright) ∧ be(x,visible)) → (be(x,noticed) ∧ be(x,active))"
+  },
+  {
+    "id": 234,
+    "rules": "∀x: be(x,alert) → (be(x,careful) → be(x,safe))"
+  },
+  {
+    "id": 235,
+    "rules": "∀x: be(x,organized) → be(x,efficient)\n\n∀x: be(x,efficient) → be(x,productive)\n\n∀x: be(x,productive) → be(x,loyal)"
+  },
+  {
+    "id": 236,
+    "rules": "∀x: be(x,curious) → be(x,informed)\n\n∀x: be(x,informed) → be(x,curious)\n\n∀x: be(x,informed) → be(x,ready)"
+  },
+  {
+    "id": 237,
+    "rules": "∀x: (be(x,honest) ∧ be(x,trusted)) → (be(x,accepted) ∨ be(x,alert))"
+  },
+  {
+    "id": 238,
+    "rules": "∀x: (be(x,rough) ∧ be(x,durable)) → (be(x,useful) ∧ be(x,organized))"
+  },
+  {
+    "id": 239,
+    "rules": "∀x: be(x,green) → (be(x,fresh) → be(x,alive))"
+  },
+  {
+    "id": 240,
+    "rules": "∀x: be(x,careful) → be(x,safe)\n\n∀x: be(x,safe) → be(x,trusted)\n\n∀x: be(x,trusted) → be(x,honest)"
+  },
+  {
+    "id": 241,
+    "rules": "∀x: be(x,patient) → be(x,focused)\n\n∀x: be(x,focused) → be(x,patient)\n\n∀x: be(x,focused) → be(x,successful)"
+  },
+  {
+    "id": 242,
+    "rules": "∀x: (be(x,gentle) ∧ be(x,calm)) → (be(x,peaceful) ∨ be(x,green))"
+  },
+  {
+    "id": 243,
+    "rules": "∀x: (be(x,round) ∧ be(x,smooth)) → (be(x,shiny) ∧ be(x,careful))"
+  },
+  {
+    "id": 244,
+    "rules": "∀x: be(x,young) → (be(x,energetic) → be(x,fast))"
+  },
+  {
+    "id": 245,
+    "rules": "∀x: be(x,furry) → be(x,warm)\n\n∀x: be(x,warm) → be(x,comfortable)\n\n∀x: be(x,comfortable) → be(x,gentle)"
+  },
+  {
+    "id": 246,
+    "rules": "∀x: be(x,blue) → be(x,cold)\n\n∀x: be(x,cold) → be(x,blue)\n\n∀x: be(x,cold) → be(x,quiet)"
+  },
+  {
+    "id": 247,
+    "rules": "∀x: (be(x,tall) ∧ be(x,strong)) → (be(x,heavy) ∨ be(x,young))"
+  },
+  {
+    "id": 248,
+    "rules": "∀x: (be(x,smart) ∧ be(x,brave)) → (be(x,respected) ∧ be(x,furry))"
+  },
+  {
+    "id": 249,
+    "rules": "∀x,y: (be(x,archived) ∧ sign(y,x)) → be(x,verified)"
+  },
+  {
+    "id": 250,
+    "rules": "∀x: (be(x,overheated) ∧ be(x,active)) → ¬be(x,safe)"
+  },
+  {
+    "id": 251,
+    "rules": "∀x: (be(x,blue)) → be(x,young)"
+  },
+  {
+    "id": 252,
+    "rules": "∀x: be(x,registered) → be(x,allowed)"
+  },
+  {
+    "id": 253,
+    "rules": "∀x: (be(x,scanned) ∧ be(x,sealed)) → be(x,accepted)"
+  },
+  {
+    "id": 254,
+    "rules": "∀x: (be(x,green) ∧ be(x,fragile)) → ¬move(robot,x)"
+  },
+  {
+    "id": 255,
+    "rules": "∀x,y: (be(x,careful) ∧ check(x,y)) → be(y,complete)"
+  },
+  {
+    "id": 256,
+    "rules": "∀x: (be(x,locked) ∧ be(x,monitored)) → be(x,secure)"
+  },
+  {
+    "id": 257,
+    "rules": "∀x: be(x,expired) → ¬be(x,approved)"
+  },
+  {
+    "id": 258,
+    "rules": "∀x: be(x,red) → be(x,visible)\n\n∀x: be(x,visible) → be(x,logged)"
+  },
+  {
+    "id": 259,
+    "rules": "∀x: (trained(x,sara) ∧ be(x,calm)) → be(x,allowed)"
+  },
+  {
+    "id": 260,
+    "rules": "∀x: (be(x,draft_only) ∧ be(x,public)) → ¬be(x,valid)"
+  },
+  {
+    "id": 261,
+    "rules": "∀x: (be(x,charged) ∧ ¬be(x,disabled)) → be(x,operational)"
+  },
+  {
+    "id": 262,
+    "rules": "∀x,y: (cleaned(x,y) ∧ be(y,opened)) → be(y,inspected)"
+  },
+  {
+    "id": 263,
+    "rules": "∀x: be(x,approved) → (be(x,assigned) → be(x,scheduled))"
+  },
+  {
+    "id": 264,
+    "rules": "∀x: (be(x,trained) ∧ be(x,certified)) → (be(x,allowed) ∧ be(x,insured))"
+  },
+  {
+    "id": 265,
+    "rules": "∀x: start(x,process) → create(process,token)\n\n∀y: create(process,y) → record(audit,y)"
+  },
+  {
+    "id": 266,
+    "rules": "∀x: be(x,online) ↔ be(x,reachable)\n\n∀x: be(x,reachable) ↔ be(x,responding)"
+  },
+  {
+    "id": 267,
+    "rules": "∀x: has(x,badge_access) → can_enter(x,lab)\n\n∀x: can_enter(x,lab) → contain(door_log,x)"
+  },
+  {
+    "id": 268,
+    "rules": "∀x,y: (hold(x,y) ∧ be(y,fragile)) → (slow(x,down) ∨ release(x,y))"
+  },
+  {
+    "id": 269,
+    "rules": "∀x,y: send(x,y) → (be(y,urgent) → approve(manager,y))"
+  },
+  {
+    "id": 270,
+    "rules": "be(alarm,armed) → be(camera,active)\n\nbe(camera,active) → be(recording,enabled)"
+  },
+  {
+    "id": 271,
+    "rules": "∀x: be(x,selected) → be(x,notified)\n\n∀x: be(x,notified) → be(x,confirms)\n\n∀x: be(x,confirms) → appear(x,final_list)"
+  },
+  {
+    "id": 272,
+    "rules": "∀x: be(x,eligible) ↔ be(x,verified)\n\n∀x: be(x,verified) ↔ have(x,valid_profile)"
+  },
+  {
+    "id": 273,
+    "rules": "∀x: (be(ticket,valid) ∧ be(gate,open)) → (may(x,board) ∧ print(system,receipt))"
+  },
+  {
+    "id": 274,
+    "rules": "∀x,y: review(x,y) → be(y,flagged)\n\n∀y: be(y,flagged) → be(y,checked)\n\n∀y: be(y,checked) → be(y,archived)"
+  },
+  {
+    "id": 275,
+    "rules": "be(switch,on) → be(lamp,powered)\n\n\n(be(lamp,powered) ∧ be(bulb,working)) → be(lamp,lit)"
+  },
+  {
+    "id": 276,
+    "rules": "∀x: be(x,calm) → be(x,focused)\n\n∀x: be(x,focused) → be(x,calm)\n\n∀x: be(x,focused) → submit(x,form)"
+  },
+  {
+    "id": 277,
+    "rules": "∀x: has(x,blue_coat) → be(x,young)"
+  },
+  {
+    "id": 278,
+    "rules": "∀x: finish(x,training) → be(x,qualified)"
+  },
+  {
+    "id": 279,
+    "rules": "∀x: be(x,careful) → be(x,reliable)"
+  },
+  {
+    "id": 280,
+    "rules": "∀x: (be(x,sealed) ∧ ¬be(x,damaged)) → be(x,approved)"
+  },
+  {
+    "id": 281,
+    "rules": "∀x: treated(x,lee) → receive(x,follow_up_call)"
+  },
+  {
+    "id": 282,
+    "rules": "∀x: help(nina,x) → be(x,included)"
+  },
+  {
+    "id": 283,
+    "rules": "∀x,y: (pickup(x,y) ∧ be(x,left)) → scan(x,y)"
+  },
+  {
+    "id": 284,
+    "rules": "∀x: be(x,submitted_before_noon) → be(x,reviewed_same_day)"
+  },
+  {
+    "id": 285,
+    "rules": "∀x: be(x,honest) → trust(committee,x)"
+  },
+  {
+    "id": 286,
+    "rules": "∀x: (be(x,old) ∧ be(x,inspected)) → be(x,repaired)"
+  },
+  {
+    "id": 287,
+    "rules": "∀x,y,z: (unlock(x,y) ∧ contain(y,z)) → record(x,y)"
+  },
+  {
+    "id": 288,
+    "rules": "∀x: (guided(teacher,x) ∧ ¬be(guidance,cancelled)) → be(x,pass)"
+  },
+  {
+    "id": 289,
+    "rules": "∀x: (be(passport,valid) ∧ have(x,ticket)) → be(x,board)"
+  },
+  {
+    "id": 290,
+    "rules": "∀x: (be(x,p) ∧ be(x,q)) → (be(x,r) ∨ be(x,s))"
+  },
+  {
+    "id": 291,
+    "rules": "∀x,y,z: (edge(x,y) ∧ edge(y,z)) → path(x,z)"
+  },
+  {
+    "id": 292,
+    "rules": "∀z: be(z,beta) → be(z,alpha)\n∀z: be(z,beta) → be(z,gamma)"
+  },
+  {
+    "id": 293,
+    "rules": "∀x,y: rel(x,y) → access(x,y)\n\n∀x,y: access(x,y) → logged(x,y)"
+  },
+  {
+    "id": 294,
+    "rules": "∀x: (be(x,s1) ∧ be(x,accepted)) → transition(x,s2)"
+  },
+  {
+    "id": 295,
+    "rules": "∀x: (be(node[x],active) ∧ be(channel[x],open)) → (be(signal[x],delivered) ∧ be(signal[x],stored))"
+  },
+  {
+    "id": 296,
+    "rules": "∀x: hold(x,k) → hold(x,l)\n\n∀x: hold(x,l) → hold(x,m)"
+  },
+  {
+    "id": 297,
+    "rules": "∀x,y,z: (r(x,y) ∧ r(y,z)) → r(x,z)"
+  },
+  {
+    "id": 298,
+    "rules": "∀x: tag(x,hot) → tag(x,review)\n\n∀x: tag(x,review) → tag(x,locked)"
+  },
+  {
+    "id": 299,
+    "rules": "∀x: (be(x,p1) ∧ be(x,p2)) → (be(x,p3) ∧ be(x,p4))"
+  },
+  {
+    "id": 300,
+    "rules": "∀x: (be(x,ready)) → be(x,checked),\n∀x: (be(x,checked)) → be(x,released)"
+  },
+  {
+    "id": 301,
+    "rules": "pair(x,y) → mirror(y,x)"
+  }
+]

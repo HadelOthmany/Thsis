@@ -1,0 +1,1507 @@
+[
+  {
+    "id": 1,
+    "original_id": 1,
+    "text": "The cat is blue. Blue things are young."
+  },
+  {
+    "id": 2,
+    "original_id": 2,
+    "text": "Bob is cold. Bob is quiet. Dave is smart. Quiet people are big."
+  },
+  {
+    "id": 3,
+    "original_id": 3,
+    "text": "Erin is cold. If Erin is not kind and Erin is not round then Erin is not green."
+  },
+  {
+    "id": 4,
+    "original_id": 4,
+    "text": "Anne is nice. Bob is round. Charlie is white. Harry is red. Round things are not kind."
+  },
+  {
+    "id": 5,
+    "original_id": 5,
+    "text": "Bob is furry. Charlie is furry. Harry is not green. If someone is not kind, then they are quiet."
+  },
+  {
+    "id": 6,
+    "original_id": 6,
+    "text": "Anne is quiet. Anne is not young. Bob is kind. Bob is young. Dave is rough. Dave is round. Dave is smart. Dave is not young. Fiona is quiet. Fiona is not round. Kind, young things are not smart."
+  },
+  {
+    "id": 7,
+    "original_id": 7,
+    "text": "The cow is rough. The cow is round. The cow likes the tiger. The tiger chases the cow. The tiger is big. The tiger is blue. The tiger likes the cow. If the cow likes the tiger and the tiger chases the cow then the cow chases the tiger."
+  },
+  {
+    "id": 8,
+    "original_id": 8,
+    "text": "Charlie is furry. Erin is red. Fiona is rough. All furry things are smart. Smart, red things are young. All red things are furry."
+  },
+  {
+    "id": 9,
+    "original_id": 9,
+    "text": "Charlie is green. Charlie is round. Fiona is green. Fiona is kind. Fiona is round. Gary is green. Gary is white. Harry is big. Harry is furry. Harry is kind. Harry is red. Harry is round. All white things are furry. All furry things are big. Red, green things are furry. Green things are white. All kind things are round. All kind things are red."
+  },
+  {
+    "id": 10,
+    "original_id": 10,
+    "text": "Bob is big. Bob is quiet. Bob is smart. Dave is big. Dave is smart. Dave is white. Harry is big. Harry is kind. Harry is smart. Harry is white. Big people are green. All round people are kind. Big, green people are round."
+  },
+  {
+    "id": 11,
+    "original_id": 11,
+    "text": "Anne is big. Anne is cold. Anne is green. Charlie is big. Charlie is furry. Dave is not nice. Dave is white. All cold, big people are white."
+  },
+  {
+    "id": 12,
+    "original_id": 12,
+    "text": "Bob is cold. Bob is quiet. Dave is cold. Dave is furry. Dave is quiet. Fiona is furry. Fiona is kind. All furry, quiet people are blue. All cold, quiet people are furry. All red people are green."
+  },
+  {
+    "id": 13,
+    "original_id": 13,
+    "text": "Charlie is furry. Charlie is kind. Charlie is red. Erin is furry. Erin is red. Erin is round. Erin is white. Gary is furry. Gary is red. Gary is round. Harry is furry. Harry is quiet. White people are quiet. Red, quiet people are kind."
+  },
+  {
+    "id": 14,
+    "original_id": 14,
+    "text": "Dave is not furry. Dave is kind. Dave is rough. Dave is white. Dave is not young. Fiona is big. Fiona is furry. Fiona is green. Fiona is not kind. Fiona is rough. Fiona is white. Fiona is young. Gary is big. Gary is white. Gary is young. Rough, white things are green. All kind, green things are big."
+  },
+  {
+    "id": 15,
+    "original_id": 15,
+    "text": "Anne is furry. Anne is kind. Anne is round. Dave is not blue. Dave is furry. Dave is green. Dave is kind. Dave is not nice. Dave is rough. Dave is round. Fiona is not blue. Fiona is furry. Fiona is kind. Fiona is rough. Gary is nice. Nice things are furry. All rough, nice things are not blue."
+  },
+  {
+    "id": 16,
+    "original_id": 16,
+    "text": "Anne is big. Anne is red. Anne is young. Dave is big. Dave is cold. Dave is furry. Dave is green. Dave is white. Dave is young. Fiona is big. Fiona is cold. Fiona is furry. Fiona is green. Fiona is red. Fiona is white. Fiona is young. Green, red people are white. Red, young people are green."
+  },
+  {
+    "id": 17,
+    "original_id": 17,
+    "text": "Bob is round. Dave is round. Erin is green. Rough people are blue. All round people are rough."
+  },
+  {
+    "id": 18,
+    "original_id": 18,
+    "text": "Bob is big. Bob is furry. Bob is green. Bob is not young. Gary is furry. Gary is smart. Harry is not green. Rough things are smart. All furry things are smart. All green, young things are big."
+  },
+  {
+    "id": 19,
+    "original_id": 19,
+    "text": "Charlie is big. Charlie is furry. Charlie is nice. Charlie is red. Charlie is round. Charlie is smart. Gary is cold. Gary is nice. Gary is round. Gary is smart. Harry is big. Harry is cold. Harry is furry. Harry is red. Harry is smart. Smart people are big. Big people are red."
+  },
+  {
+    "id": 20,
+    "original_id": 20,
+    "text": "Anne is rough. Charlie is red. Fiona is quiet. Gary is cold. Cold things are quiet."
+  },
+  {
+    "id": 21,
+    "original_id": 21,
+    "text": "Bob is big. Bob is cold. Bob is green. Charlie is round. Fiona is green. Fiona is nice. Fiona is round. All quiet people are green. Smart people are cold. All round people are quiet."
+  },
+  {
+    "id": 22,
+    "original_id": 22,
+    "text": "Fiona is cold. Fiona is kind. Fiona is nice. Fiona is quiet. Fiona is red. Fiona is rough. Fiona is round. All rough, kind people are nice."
+  },
+  {
+    "id": 23,
+    "original_id": 23,
+    "text": "Bob is not green. Bob is nice. Bob is young. Dave is round. Dave is smart. Fiona is rough. Gary is green. All rough things are blue. Green things are not rough. Green, rough things are not nice."
+  },
+  {
+    "id": 24,
+    "original_id": 24,
+    "text": "Bob is furry. Bob is green. Bob is quiet. Bob is round. Erin is red. Erin is young. Gary is green. Harry is furry. Harry is quiet. Harry is rough. Green people are furry."
+  },
+  {
+    "id": 25,
+    "original_id": 25,
+    "text": "The bear is green. The bear is kind. The bear is nice. Kind things are nice."
+  },
+  {
+    "id": 26,
+    "original_id": 26,
+    "text": "Anne is smart. Erin is round. Harry is quiet. All round things are nice. Nice things are green."
+  },
+  {
+    "id": 27,
+    "original_id": 27,
+    "text": "Anne is furry. Anne is red. Anne is rough. Anne is white. Dave is big. Dave is green. Dave is young. Rough, big people are furry. All green people are rough."
+  },
+  {
+    "id": 28,
+    "original_id": 28,
+    "text": "Bob is blue. Bob is cold. Bob is green. Bob is rough. Charlie is furry. Charlie is green. Charlie is kind. Charlie is quiet. Gary is cold. Gary is kind. Gary is quiet. Gary is rough. Rough, green people are kind."
+  },
+  {
+    "id": 29,
+    "original_id": 29,
+    "text": "Anne is green. Anne is nice. Anne is round. Charlie is furry. Charlie is green. Dave is nice. Dave is young. Gary is furry. Gary is green. Gary is nice. Gary is quiet. Gary is round. Gary is white. Gary is young. Young, furry things are green. All furry, nice things are round. All young things are green. Round things are white. All nice, white things are furry. All young things are nice. Green, young things are quiet. Young, quiet things are white."
+  },
+  {
+    "id": 30,
+    "original_id": 30,
+    "text": "The mouse is big. The mouse is blue. The mouse is nice. The mouse is red. The mouse is young. Blue things are big."
+  },
+  {
+    "id": 31,
+    "original_id": 31,
+    "text": "Anne is blue. Anne is rough. Dave is not red. Dave is rough. Dave is not round. Erin is green. Gary is not nice. Red, nice people are rough. White people are nice."
+  },
+  {
+    "id": 32,
+    "original_id": 32,
+    "text": "Anne is blue. Anne is cold. Anne is furry. Anne is quiet. Anne is red. Anne is rough. Anne is smart. All quiet things are cold. All red things are smart. Quiet things are rough. All smart things are red. Rough things are quiet. Furry things are rough."
+  },
+  {
+    "id": 33,
+    "original_id": 33,
+    "text": "The dog needs the squirrel. The lion is young. The squirrel likes the dog. Round, young things are blue."
+  },
+  {
+    "id": 34,
+    "original_id": 34,
+    "text": "Erin is red. Fiona is green. Fiona is white. Gary is nice. Gary is rough. Harry is nice. Harry is rough. All green, white things are rough. All red things are green. All nice things are kind. Green things are kind. Big, kind things are white. All kind things are big."
+  },
+  {
+    "id": 35,
+    "original_id": 35,
+    "text": "Charlie is cold. Charlie is round. Dave is cold. Dave is white. Erin is cold. Harry is green. Harry is white. Furry things are cold. Round things are white. All round, green things are furry."
+  },
+  {
+    "id": 36,
+    "original_id": 36,
+    "text": "Bob is big. Dave is round. Fiona is not cold. Round things are nice. All cold things are smart. All kind things are round. All big things are not round. All big, smart things are not nice. All nice things are cold."
+  },
+  {
+    "id": 37,
+    "original_id": 37,
+    "text": "Bob is green. Dave is blue. Dave is red. Dave is rough. Dave is smart. Fiona is rough. Fiona is white. Gary is nice. Gary is red. Gary is white. Red, rough people are blue. Rough, white people are red."
+  },
+  {
+    "id": 38,
+    "original_id": 38,
+    "text": "Anne is rough. Anne is young. Fiona is rough. Gary is cold. Gary is white. Harry is big. Harry is cold. Harry is furry. Harry is quiet. Harry is rough. All rough things are furry."
+  },
+  {
+    "id": 39,
+    "original_id": 39,
+    "text": "Charlie is blue. Charlie is cold. Charlie is quiet. Charlie is rough. Charlie is round. Fiona is cold. Fiona is rough. Fiona is round. Gary is furry. Gary is quiet. All red people are furry. All furry people are round. All round people are cold."
+  },
+  {
+    "id": 40,
+    "original_id": 40,
+    "text": "Erin is quiet. Erin is smart. Erin is white. Gary is green. Gary is kind. Harry is green. Harry is kind. Harry is quiet. Harry is red. Harry is smart. Harry is white. Harry is young. All white, quiet people are kind."
+  },
+  {
+    "id": 41,
+    "original_id": 41,
+    "text": "Bob is big. Bob is blue. Bob is nice. Bob is quiet. Bob is round. Bob is smart. Fiona is blue. Fiona is quiet. Fiona is red. Fiona is round. Big things are smart. All nice things are big."
+  },
+  {
+    "id": 42,
+    "original_id": 42,
+    "text": "Anne is cold. Anne is kind. Charlie is kind. All kind, red people are furry. All cold, kind people are smart. All cold, smart people are green. Green people are rough. All red, kind people are cold. All kind people are cold."
+  },
+  {
+    "id": 43,
+    "original_id": 43,
+    "text": "Anne is big. Anne is cold. Anne is green. Anne is quiet. Anne is rough. Anne is round. Bob is cold. Bob is nice. Bob is quiet. Bob is rough. Bob is round. Dave is green. Dave is nice. Dave is quiet. Dave is round. All green things are big."
+  },
+  {
+    "id": 44,
+    "original_id": 44,
+    "text": "Dave is big. Dave is nice. Dave is rough. Dave is round. Erin is not big. Erin is smart. Erin is young. Harry is big. Harry is rough. Harry is not smart. All kind, young people are big. All nice people are not smart."
+  },
+  {
+    "id": 45,
+    "original_id": 45,
+    "text": "Dave is quiet. Dave is white. Fiona is furry. Cold things are not blue. All quiet things are cold"
+  },
+  {
+    "id": 46,
+    "original_id": 46,
+    "text": "Bob is cold. Bob is red. Bob is round. Bob is smart. Dave is green. Dave is round. Dave is smart. Erin is big. Erin is green. Erin is not red. Fiona is big. Fiona is not cold. Fiona is green. Fiona is red. Fiona is not smart. Smart, round things are green. Green things are big."
+  },
+  {
+    "id": 47,
+    "original_id": 47,
+    "text": "Erin is big. Erin is blue. Erin is nice. Erin is quiet. Erin is red. Erin is round. Erin is smart. Fiona is big. Fiona is blue. Fiona is nice. Fiona is quiet. Fiona is red. Fiona is round. Fiona is smart. Gary is big. Big, round things are smart."
+  },
+  {
+    "id": 48,
+    "original_id": 48,
+    "text": "Anne is kind. Bob is furry. Dave is young. Erin is rough. Furry, green things are smart. All rough things are furry. All furry things are kind. All big things are rough. All smart, big things are young. All rough things are kind."
+  },
+  {
+    "id": 49,
+    "original_id": 49,
+    "text": "Bob is green. Bob is kind. Bob is nice. Dave is green. Dave is kind. Dave is rough. Dave is smart. Fiona is big. Fiona is nice. Fiona is smart. All white things are green. All green things are rough."
+  },
+  {
+    "id": 50,
+    "original_id": 50,
+    "text": "Charlie is blue. Charlie is cold. Charlie is furry. Charlie is green. Charlie is red. Charlie is rough. Charlie is young. Fiona is cold. Fiona is furry. Fiona is young. All cold, young people are red."
+  },
+  {
+    "id": 51,
+    "original_id": 52,
+    "text": "Charlie is not nice. Kind, nice people are not quiet."
+  },
+  {
+    "id": 52,
+    "original_id": 53,
+    "text": "Charlie is young. Fiona is kind. Harry is smart. Kind people are blue. All white people are young. Young people are round."
+  },
+  {
+    "id": 53,
+    "original_id": 54,
+    "text": "Charlie is blue. Charlie is furry. Charlie is green. Charlie is kind. Charlie is rough. Charlie is round. Charlie is smart. All green things are kind."
+  },
+  {
+    "id": 54,
+    "original_id": 56,
+    "text": "The mouse is cold. The mouse is green. The mouse is kind. The mouse is nice. The mouse is red. Green things are red. All kind things are green."
+  },
+  {
+    "id": 55,
+    "original_id": 58,
+    "text": "Anne is nice. Anne is quiet. Fiona is blue. Fiona is cold. Fiona is furry. Fiona is rough. Fiona is young. Harry is furry. Harry is rough. Harry is young. Quiet people are furry. All furry people are blue."
+  },
+  {
+    "id": 56,
+    "original_id": 59,
+    "text": "Anne is not round. Bob is blue. Erin is not blue. Harry is furry. All blue people are kind."
+  },
+  {
+    "id": 57,
+    "original_id": 61,
+    "text": "Erin is big. Erin is furry. Erin is quiet. Erin is young. Fiona is big. Fiona is furry. Fiona is quiet. Fiona is rough. Fiona is white. Gary is rough. Gary is white. Gary is not young. Harry is furry. Harry is not smart. Harry is white. Harry is young. Furry, big things are quiet. All furry things are rough. All rough things are big."
+  },
+  {
+    "id": 58,
+    "original_id": 62,
+    "text": "Charlie is big. Charlie is cold. Charlie is green. Charlie is kind. Charlie is smart. Erin is big. Erin is cold. Erin is quiet. Erin is smart. Erin is young. Smart, kind people are young."
+  },
+  {
+    "id": 59,
+    "original_id": 64,
+    "text": "Dave is green. Dave is red. Dave is round. Erin is cold. Erin is round. Gary is green. Harry is rough. Rough people are red. All cold people are rough."
+  },
+  {
+    "id": 60,
+    "original_id": 65,
+    "text": "Bob is big. Bob is cold. Bob is green. Bob is kind. Bob is red. Dave is big. Dave is cold. Dave is green. Dave is kind. Dave is red. Dave is young. Gary is cold. Gary is furry. Gary is green. Gary is red. Cold things are young."
+  },
+  {
+    "id": 61,
+    "original_id": 66,
+    "text": "Anne is young. Fiona is not big. Fiona is blue. Fiona is cold. Fiona is rough. Gary is big. Gary is kind. Gary is young. Harry is not cold. Harry is young. Cold things are red."
+  },
+  {
+    "id": 62,
+    "original_id": 68,
+    "text": "Charlie is blue. Charlie is nice. Dave is kind. Fiona is blue. Fiona is kind. Fiona is young. Gary is kind. All blue people are smart. All smart people are green."
+  },
+  {
+    "id": 63,
+    "original_id": 69,
+    "text": "Erin is round. All smart things are red. Young things are smart. All round things are young."
+  },
+  {
+    "id": 64,
+    "original_id": 70,
+    "text": "Bob is blue. Bob is furry. Bob is nice. Bob is rough. Bob is smart. Bob is white. Gary is blue. Gary is cold. Gary is furry. Gary is white. All cold people are nice. All blue people are nice."
+  },
+  {
+    "id": 65,
+    "original_id": 72,
+    "text": "Bob is furry. Bob is rough. Bob is round. Charlie is big. Charlie is furry. Charlie is green. Charlie is kind. Charlie is rough. Charlie is round. Charlie is smart. Kind, furry people are rough. Rough people are furry."
+  },
+  {
+    "id": 66,
+    "original_id": 74,
+    "text": "Anne is blue. Anne is green. Anne is nice. Anne is quiet. Anne is rough. Fiona is blue. Fiona is quiet. All green things are rough. Rough, green things are blue. All quiet, blue things are white."
+  },
+  {
+    "id": 67,
+    "original_id": 75,
+    "text": "The mouse is red. If someone is red and not rough then they are nice."
+  },
+  {
+    "id": 68,
+    "original_id": 77,
+    "text": "The rabbit needs the squirrel. The squirrel is cold. The squirrel sees the rabbit. If someone needs the squirrel then the squirrel is nice."
+  },
+  {
+    "id": 69,
+    "original_id": 79,
+    "text": "Anne is smart. Dave is young. Erin is white. White, smart people are young. If someone is not furry then they are smart."
+  },
+  {
+    "id": 70,
+    "original_id": 81,
+    "text": "Dave is red. Gary is cold. Gary is nice. Kind things are nice. All nice, smart things are not furry. If something is red then it is kind."
+  },
+  {
+    "id": 71,
+    "original_id": 83,
+    "text": "Erin is kind. Fiona is not smart. Gary is blue. Harry is white. All smart things are young. Young things are smart. All furry things are young. All smart, kind things are not blue. Blue things are furry. If something is young and not furry then it is kind."
+  },
+  {
+    "id": 72,
+    "original_id": 84,
+    "text": "The bald eagle is young. The rabbit is cold. If someone does not eat the bald eagle then the bald eagle chases the rabbit."
+  },
+  {
+    "id": 73,
+    "original_id": 85,
+    "text": "Charlie is blue. Charlie is green. Charlie is quiet. Erin is blue. Erin is quiet. Erin is red. Erin is rough. Gary is cold. Gary is green. Gary is rough. Cold, green people are quiet. If someone is blue then they are nice. Blue people are quiet. All red, green people are cold. Rough people are quiet. All blue people are red."
+  },
+  {
+    "id": 74,
+    "original_id": 86,
+    "text": "The bear eats the rabbit. The dog likes the rabbit. The rabbit is round. The tiger eats the dog. If someone is round then they eat the tiger."
+  },
+  {
+    "id": 75,
+    "original_id": 87,
+    "text": "Dave is blue. Dave is quiet. Erin is quiet. Erin is red. Erin is rough. Erin is round. Fiona is blue. Fiona is furry. Fiona is quiet. Fiona is red. Fiona is rough. Fiona is young. Quiet people are blue. If someone is red then they are round."
+  },
+  {
+    "id": 76,
+    "original_id": 88,
+    "text": "Bob is big. Bob is cold. Bob is kind. Bob is nice. Bob is red. Bob is round. Bob is young. Fiona is big. Fiona is nice. Fiona is young. Gary is big. Gary is cold. Gary is kind. Gary is red. Gary is round. Gary is young. If Gary is cold then Gary is young. Young, big things are red. All big things are kind."
+  },
+  {
+    "id": 77,
+    "original_id": 89,
+    "text": "Anne is furry. Anne is red. Anne is rough. Charlie is rough. Charlie is round. Gary is big. Gary is red. Gary is rough. Gary is smart. Harry is blue. Harry is furry. Harry is round. Big, round people are blue. If Gary is furry and Gary is smart then Gary is round. All red people are round."
+  },
+  {
+    "id": 78,
+    "original_id": 90,
+    "text": "The cow is young. The lion visits the mouse. The mouse is rough. All young things are blue. If something eats the cow then it eats the mouse."
+  },
+  {
+    "id": 79,
+    "original_id": 91,
+    "text": "Anne is red. Fiona is red. Gary is quiet. Harry is cold. All green things are nice. All furry things are green. All young things are cold. Cold things are red. If something is red then it is green. Green, cold things are quiet."
+  },
+  {
+    "id": 80,
+    "original_id": 93,
+    "text": "Bob is green. Charlie is cold. Charlie is smart. Gary is big. Gary is green. Gary is white. Gary is young. If Gary is big and Gary is blue then Gary is cold. Young people are blue."
+  },
+  {
+    "id": 81,
+    "original_id": 95,
+    "text": "Charlie is cold. Charlie is nice. Dave is cold. Dave is kind. Dave is nice. Dave is red. Fiona is big. Fiona is cold. Fiona is kind. Fiona is nice. Gary is green. Gary is kind. Green, red people are cold. If someone is green and blue then they are big. Cold, nice people are blue. Nice people are red. All kind, red people are nice. Big people are kind. Big people are green. Blue, nice people are red. All green people are nice."
+  },
+  {
+    "id": 82,
+    "original_id": 97,
+    "text": "Dave is cold. Dave is quiet. Dave is rough. Dave is white. Fiona is nice. Fiona is quiet. Fiona is young. Harry is big. Harry is nice. Harry is young. All rough, big people are white. If someone is big then they are rough."
+  },
+  {
+    "id": 83,
+    "original_id": 98,
+    "text": "Erin is cold. Fiona is nice. Young people are furry. If someone is not furry then they are not green."
+  },
+  {
+    "id": 84,
+    "original_id": 99,
+    "text": "Bob is kind. Bob is nice. Bob is quiet. Bob is smart. Charlie is kind. Fiona is kind. Fiona is smart. Gary is furry. Gary is quiet. Gary is round. All kind, round people are smart. Quiet people are nice. Quiet, nice people are kind. Nice people are round. If someone is quiet then they are kind. Furry, quiet people are round. Furry people are quiet. Kind people are quiet."
+  },
+  {
+    "id": 85,
+    "original_id": 100,
+    "text": "Anne is white. Anne is young. Charlie is cold. Charlie is white. Erin is round. Erin is young. Fiona is white. Young things are white. If Fiona is big and Fiona is round then Fiona is green. All white, round things are big."
+  },
+  {
+    "id": 86,
+    "original_id": 102,
+    "text": "Dave is rough. Gary is not smart. Harry is red. White things are round. If something is not nice and not round then it is not white."
+  },
+  {
+    "id": 87,
+    "original_id": 104,
+    "text": "Anne is green. Dave is blue. Erin is smart. If something is furry then it is quiet. All green things are blue. Green, blue things are furry."
+  },
+  {
+    "id": 88,
+    "original_id": 106,
+    "text": "Anne is red. Anne is rough. Dave is quiet. Dave is rough. Fiona is cold. Fiona is furry. Fiona is smart. Red things are kind. All smart things are rough. If Dave is cold then Dave is smart. Rough, red things are kind. All smart things are red. Rough things are smart. All red things are smart. All quiet, smart things are not furry."
+  },
+  {
+    "id": 89,
+    "original_id": 108,
+    "text": "The cat needs the dog. The dog is big. The dog is blue. The dog needs the tiger. The rabbit is round. The tiger is round. The tiger does not need the cat. If the dog does not like the rabbit then the rabbit sees the dog."
+  },
+  {
+    "id": 90,
+    "original_id": 110,
+    "text": "Bob is kind. Fiona is smart. Gary is rough. Harry is green. Smart people are rough. If someone is round and kind then they are rough. Rough people are round."
+  },
+  {
+    "id": 91,
+    "original_id": 112,
+    "text": "The dog is big. All big people are green. If someone is young then they are big."
+  },
+  {
+    "id": 92,
+    "original_id": 113,
+    "text": "Bob is green. Bob is rough. Bob is young. Harry is blue. Harry is furry. Harry is nice. Harry is red. If someone is not green then they are rough. All blue people are furry."
+  },
+  {
+    "id": 93,
+    "original_id": 115,
+    "text": "Charlie is big. Charlie is not kind. Dave is green. Dave is nice. Erin is nice. Erin is not quiet. Harry is not green. Harry is nice. Harry is not quiet. Harry is smart. If someone is kind then they are furry. All green, smart people are kind. Quiet people are nice."
+  },
+  {
+    "id": 94,
+    "original_id": 116,
+    "text": "Anne is cold. Bob is green. Bob is red. Charlie is red. Charlie is round. Harry is round. Harry is white. If something is round then it is green. Green things are red."
+  },
+  {
+    "id": 95,
+    "original_id": 118,
+    "text": "Bob is furry. Bob is nice. Bob is quiet. Bob is rough. Harry is cold. Harry is furry. Harry is nice. Harry is quiet. Harry is round. Harry is young. Rough things are cold. All round, quiet things are furry. If something is cold and rough then it is young. Round, furry things are rough. Young, quiet things are round. All round things are cold. All young things are round. All cold, nice things are furry."
+  },
+  {
+    "id": 96,
+    "original_id": 120,
+    "text": "Erin is green. Gary is smart. Harry is quiet. Kind things are not cold. All cold things are not quiet. If something is not green then it is kind. Rough things are not white. All kind things are not rough. All white things are not smart."
+  },
+  {
+    "id": 97,
+    "original_id": 122,
+    "text": "Charlie is green. Charlie is red. Erin is round. Fiona is blue. Fiona is nice. Fiona is round. Harry is red. All red, green things are smart. Smart, blue things are red. All red things are rough. Nice things are green. All rough things are round. If Erin is nice then Erin is smart. All green, blue things are red. All round things are nice."
+  },
+  {
+    "id": 98,
+    "original_id": 124,
+    "text": "Anne is furry. Anne is kind. Anne is round. Anne is smart. Bob is white. Charlie is kind. Charlie is quiet. Charlie is white. Harry is furry. Harry is kind. Harry is quiet. Harry is red. Harry is round. Harry is smart. Harry is white. If something is kind and quiet then it is round."
+  },
+  {
+    "id": 99,
+    "original_id": 126,
+    "text": "Anne is big. Anne is kind. Anne is rough. Erin is big. Erin is furry. Erin is kind. Erin is nice. Erin is rough. Erin is round. Fiona is big. Fiona is furry. Fiona is kind. Fiona is nice. Fiona is rough. Fiona is round. Fiona is smart. Big, rough things are furry. If something is furry and nice then it is big."
+  },
+  {
+    "id": 100,
+    "original_id": 128,
+    "text": "Bob is not necessarily kind. However, the record later states clearly that Bob is kind. Every kind thing becomes happy, and every happy thing becomes calm. It is not true that Bob is calm."
+  },
+  {
+    "id": 101,
+    "original_id": 129,
+    "text": "It is not necessarily true that Alice is brave, so that first sentence should not be treated as a negative fact. The definite facts are that Alice is smart, all smart things are brave, and all brave things are respected. Still, the final statement says that Alice is not respected."
+  },
+  {
+    "id": 102,
+    "original_id": 130,
+    "text": "Max is tall only if Max is strong. Max is strong only if Max is heavy. The story asserts that Max is tall, but it is not true that Max is heavy. Some unrelated tall things may fail to be heavy, but this does not change the two only-if rules for Max."
+  },
+  {
+    "id": 103,
+    "original_id": 131,
+    "text": "Fiona is blue if and only if Fiona is cold. Also, Fiona is cold if and only if Fiona is quiet. The notes confirm that Fiona is blue. A later line says it is not the case that Fiona is quiet."
+  },
+  {
+    "id": 104,
+    "original_id": 132,
+    "text": "Unless Dave is blocked, Dave is furry; in this dataset sentence, 'blocked' means the exception that prevents being furry. Dave is not blocked. All furry things are warm, and all warm things are comfortable. The last sentence says Dave is not comfortable."
+  },
+  {
+    "id": 105,
+    "original_id": 133,
+    "text": "Erin is not necessarily young. However, the record later states clearly that Erin is young. Every young thing becomes energetic, and every energetic thing becomes fast. It is not true that Erin is fast."
+  },
+  {
+    "id": 106,
+    "original_id": 134,
+    "text": "It is not necessarily true that Gary is smooth, so that first sentence should not be treated as a negative fact. The definite facts are that Gary is round, all round things are smooth, and all smooth things are shiny. Still, the final statement says that Gary is not shiny."
+  },
+  {
+    "id": 107,
+    "original_id": 135,
+    "text": "Hana is gentle only if Hana is calm. Hana is calm only if Hana is peaceful. The story asserts that Hana is gentle, but it is not true that Hana is peaceful. Some unrelated gentle things may fail to be peaceful, but this does not change the two only-if rules for Hana."
+  },
+  {
+    "id": 108,
+    "original_id": 136,
+    "text": "Lina is patient if and only if Lina is focused. Also, Lina is focused if and only if Lina is successful. The notes confirm that Lina is patient. A later line says it is not the case that Lina is successful."
+  },
+  {
+    "id": 109,
+    "original_id": 137,
+    "text": "Unless Omar is blocked, Omar is careful; in this dataset sentence, 'blocked' means the exception that prevents being careful. Omar is not blocked. All careful things are safe, and all safe things are trusted. The last sentence says Omar is not trusted."
+  },
+  {
+    "id": 110,
+    "original_id": 138,
+    "text": "Nora is not necessarily green. However, the record later states clearly that Nora is green. Every green thing becomes fresh, and every fresh thing becomes alive. It is not true that Nora is alive."
+  },
+  {
+    "id": 111,
+    "original_id": 139,
+    "text": "It is not necessarily true that Sam is durable, so that first sentence should not be treated as a negative fact. The definite facts are that Sam is rough, all rough things are durable, and all durable things are useful. Still, the final statement says that Sam is not useful."
+  },
+  {
+    "id": 112,
+    "original_id": 140,
+    "text": "Mira is honest only if Mira is trusted. Mira is trusted only if Mira is accepted. The story asserts that Mira is honest, but it is not true that Mira is accepted. Some unrelated honest things may fail to be accepted, but this does not change the two only-if rules for Mira."
+  },
+  {
+    "id": 113,
+    "original_id": 141,
+    "text": "Leo is curious if and only if Leo is informed. Also, Leo is informed if and only if Leo is ready. The notes confirm that Leo is curious. A later line says it is not the case that Leo is ready."
+  },
+  {
+    "id": 114,
+    "original_id": 142,
+    "text": "Unless Sara is blocked, Sara is organized; in this dataset sentence, 'blocked' means the exception that prevents being organized. Sara is not blocked. All organized things are efficient, and all efficient things are productive. The last sentence says Sara is not productive."
+  },
+  {
+    "id": 115,
+    "original_id": 143,
+    "text": "Adam is not necessarily alert. However, the record later states clearly that Adam is alert. Every alert thing becomes careful, and every careful thing becomes safe. It is not true that Adam is safe."
+  },
+  {
+    "id": 116,
+    "original_id": 144,
+    "text": "It is not necessarily true that Yara is visible, so that first sentence should not be treated as a negative fact. The definite facts are that Yara is bright, all bright things are visible, and all visible things are noticed. Still, the final statement says that Yara is not noticed."
+  },
+  {
+    "id": 117,
+    "original_id": 145,
+    "text": "Noah is loyal only if Noah is trusted. Noah is trusted only if Noah is protected. The story asserts that Noah is loyal, but it is not true that Noah is protected. Some unrelated loyal things may fail to be protected, but this does not change the two only-if rules for Noah."
+  },
+  {
+    "id": 118,
+    "original_id": 146,
+    "text": "Iris is silent if and only if Iris is calm. Also, Iris is calm if and only if Iris is stable. The notes confirm that Iris is silent. A later line says it is not the case that Iris is stable."
+  },
+  {
+    "id": 119,
+    "original_id": 147,
+    "text": "Unless Zain is blocked, Zain is active; in this dataset sentence, 'blocked' means the exception that prevents being active. Zain is not blocked. All active things are fit, and all fit things are healthy. The last sentence says Zain is not healthy."
+  },
+  {
+    "id": 120,
+    "original_id": 148,
+    "text": "Mila is not necessarily warm. However, the record later states clearly that Mila is warm. Every warm thing becomes comfortable, and every comfortable thing becomes relaxed. It is not true that Mila is relaxed."
+  },
+  {
+    "id": 121,
+    "original_id": 149,
+    "text": "It is not necessarily true that Evan is careful, so that first sentence should not be treated as a negative fact. The definite facts are that Evan is wise, all wise things are careful, and all careful things are safe. Still, the final statement says that Evan is not safe."
+  },
+  {
+    "id": 122,
+    "original_id": 150,
+    "text": "Rami is clean only if Rami is safe. Rami is safe only if Rami is approved. The story asserts that Rami is clean, but it is not true that Rami is approved. Some unrelated clean things may fail to be approved, but this does not change the two only-if rules for Rami."
+  },
+  {
+    "id": 123,
+    "original_id": 151,
+    "text": "Tara is trained if and only if Tara is skilled. Also, Tara is skilled if and only if Tara is hired. The notes confirm that Tara is trained. A later line says it is not the case that Tara is hired."
+  },
+  {
+    "id": 124,
+    "original_id": 152,
+    "text": "Unless Jon is blocked, Jon is polite; in this dataset sentence, 'blocked' means the exception that prevents being polite. Jon is not blocked. All polite things are liked, and all liked things are invited. The last sentence says Jon is not invited."
+  },
+  {
+    "id": 125,
+    "original_id": 153,
+    "text": "All things that are both kind and happy are calm. Erin is kind. Erin is happy. Most kind things in the background are irrelevant, but this universal rule applies to Erin. The text nevertheless states that Erin is not calm."
+  },
+  {
+    "id": 126,
+    "original_id": 154,
+    "text": "No smart thing is respected. Gary is described as smart, while Hana is mentioned only as a distraction. Later, the same text says that Gary is respected. The sentence 'some smart things are brave' appears too, but it does not remove the universal negative rule."
+  },
+  {
+    "id": 127,
+    "original_id": 155,
+    "text": "Every tall item is strong; every strong item is heavy. Hana is tall. Not all heavy items are useful, but that is only extra information. The important final fact is that Hana is not heavy."
+  },
+  {
+    "id": 128,
+    "original_id": 156,
+    "text": "For each object, being blue is sufficient for being cold. For each object, being cold is sufficient for being quiet. Lina is blue. The report also says that Lina lacks quiet, even though it mentions that some other objects are quiet."
+  },
+  {
+    "id": 129,
+    "original_id": 157,
+    "text": "All furry and warm things are comfortable. Omar and Nora are both furry; only Omar is explicitly warm. Therefore the rule applies to Omar. The text then says that neither Omar nor Nora is comfortable."
+  },
+  {
+    "id": 130,
+    "original_id": 158,
+    "text": "All things that are both young and energetic are fast. Nora is young. Nora is energetic. Most young things in the background are irrelevant, but this universal rule applies to Nora. The text nevertheless states that Nora is not fast."
+  },
+  {
+    "id": 131,
+    "original_id": 159,
+    "text": "No round thing is shiny. Sam is described as round, while Mira is mentioned only as a distraction. Later, the same text says that Sam is shiny. The sentence 'some round things are smooth' appears too, but it does not remove the universal negative rule."
+  },
+  {
+    "id": 132,
+    "original_id": 160,
+    "text": "Every gentle item is calm; every calm item is peaceful. Mira is gentle. Not all peaceful items are useful, but that is only extra information. The important final fact is that Mira is not peaceful."
+  },
+  {
+    "id": 133,
+    "original_id": 161,
+    "text": "For each object, being patient is sufficient for being focused. For each object, being focused is sufficient for being successful. Leo is patient. The report also says that Leo lacks successful, even though it mentions that some other objects are successful."
+  },
+  {
+    "id": 134,
+    "original_id": 162,
+    "text": "All careful and safe things are trusted. Sara and Adam are both careful; only Sara is explicitly safe. Therefore the rule applies to Sara. The text then says that neither Sara nor Adam is trusted."
+  },
+  {
+    "id": 135,
+    "original_id": 163,
+    "text": "All things that are both green and fresh are alive. Adam is green. Adam is fresh. Most green things in the background are irrelevant, but this universal rule applies to Adam. The text nevertheless states that Adam is not alive."
+  },
+  {
+    "id": 136,
+    "original_id": 164,
+    "text": "No rough thing is useful. Yara is described as rough, while Noah is mentioned only as a distraction. Later, the same text says that Yara is useful. The sentence 'some rough things are durable' appears too, but it does not remove the universal negative rule."
+  },
+  {
+    "id": 137,
+    "original_id": 165,
+    "text": "Every honest item is trusted; every trusted item is accepted. Noah is honest. Not all accepted items are useful, but that is only extra information. The important final fact is that Noah is not accepted."
+  },
+  {
+    "id": 138,
+    "original_id": 166,
+    "text": "For each object, being curious is sufficient for being informed. For each object, being informed is sufficient for being ready. Iris is curious. The report also says that Iris lacks ready, even though it mentions that some other objects are ready."
+  },
+  {
+    "id": 139,
+    "original_id": 167,
+    "text": "All organized and efficient things are productive. Zain and Mila are both organized; only Zain is explicitly efficient. Therefore the rule applies to Zain. The text then says that neither Zain nor Mila is productive."
+  },
+  {
+    "id": 140,
+    "original_id": 168,
+    "text": "All things that are both alert and careful are safe. Mila is alert. Mila is careful. Most alert things in the background are irrelevant, but this universal rule applies to Mila. The text nevertheless states that Mila is not safe."
+  },
+  {
+    "id": 141,
+    "original_id": 169,
+    "text": "No bright thing is noticed. Evan is described as bright, while Rami is mentioned only as a distraction. Later, the same text says that Evan is noticed. The sentence 'some bright things are visible' appears too, but it does not remove the universal negative rule."
+  },
+  {
+    "id": 142,
+    "original_id": 170,
+    "text": "Every loyal item is trusted; every trusted item is protected. Rami is loyal. Not all protected items are useful, but that is only extra information. The important final fact is that Rami is not protected."
+  },
+  {
+    "id": 143,
+    "original_id": 171,
+    "text": "For each object, being silent is sufficient for being calm. For each object, being calm is sufficient for being stable. Tara is silent. The report also says that Tara lacks stable, even though it mentions that some other objects are stable."
+  },
+  {
+    "id": 144,
+    "original_id": 172,
+    "text": "All active and fit things are healthy. Jon and Bob are both active; only Jon is explicitly fit. Therefore the rule applies to Jon. The text then says that neither Jon nor Bob is healthy."
+  },
+  {
+    "id": 145,
+    "original_id": 173,
+    "text": "All things that are both warm and comfortable are relaxed. Bob is warm. Bob is comfortable. Most warm things in the background are irrelevant, but this universal rule applies to Bob. The text nevertheless states that Bob is not relaxed."
+  },
+  {
+    "id": 146,
+    "original_id": 174,
+    "text": "No wise thing is safe. Alice is described as wise, while Max is mentioned only as a distraction. Later, the same text says that Alice is safe. The sentence 'some wise things are careful' appears too, but it does not remove the universal negative rule."
+  },
+  {
+    "id": 147,
+    "original_id": 175,
+    "text": "Every clean item is safe; every safe item is approved. Max is clean. Not all approved items are useful, but that is only extra information. The important final fact is that Max is not approved."
+  },
+  {
+    "id": 148,
+    "original_id": 176,
+    "text": "For each object, being trained is sufficient for being skilled. For each object, being skilled is sufficient for being hired. Fiona is trained. The report also says that Fiona lacks hired, even though it mentions that some other objects are hired."
+  },
+  {
+    "id": 149,
+    "original_id": 177,
+    "text": "All polite and liked things are invited. Dave and Erin are both polite; only Dave is explicitly liked. Therefore the rule applies to Dave. The text then says that neither Dave nor Erin is invited."
+  },
+  {
+    "id": 150,
+    "original_id": 178,
+    "text": "P(y) is true. For all x, P(x) is equivalent to Q(x). For all x, Q(x) implies R(x). The final atom says not R(y)."
+  },
+  {
+    "id": 151,
+    "original_id": 179,
+    "text": "Pursuant to applicable rules, any object that is both type A and type B must be either disposed of or retained. The object is type A and type B. The object is neither disposed of nor retained."
+  },
+  {
+    "id": 152,
+    "original_id": 180,
+    "text": "P(x) holds only if Q(x) holds, and Q(x) holds only if R(x) holds. P(x) is explicitly true. R(x) is explicitly false."
+  },
+  {
+    "id": 153,
+    "original_id": 181,
+    "text": "R(w, b) holds. For every x and y, if R(x,y) holds, then S(y,x) holds. The same example states that S(b,w) does not hold."
+  },
+  {
+    "id": 154,
+    "original_id": 182,
+    "text": "P(v) and Q(v) are both true. For every x, if P(x) and Q(x), then S(x) and T(x). The dataset denies T(v) while leaving S(v) unspecified."
+  },
+  {
+    "id": 155,
+    "original_id": 183,
+    "text": "P(u) is true. For all x, if P(x) then Q(x). For all x, if Q(x) then R(x). The record for object u also says that R(u) is false."
+  },
+  {
+    "id": 156,
+    "original_id": 184,
+    "text": "P(t) is true. For all x, P(x) is equivalent to Q(x). For all x, Q(x) implies R(x). The final atom says not R(t)."
+  },
+  {
+    "id": 157,
+    "original_id": 185,
+    "text": "P(s) holds only if Q(s) holds, and Q(s) holds only if R(s) holds. P(s) is explicitly true. R(s) is explicitly false."
+  },
+  {
+    "id": 158,
+    "original_id": 186,
+    "text": "R(r, b) holds. For every x and y, if R(x,y) holds, then S(y,x) holds. The same example states that S(b,r) does not hold."
+  },
+  {
+    "id": 159,
+    "original_id": 187,
+    "text": "P(q) and Q(q) are both true. For every x, if P(x) and Q(x), then S(x) and T(x). The dataset denies T(q) while leaving S(q) unspecified."
+  },
+  {
+    "id": 160,
+    "original_id": 188,
+    "text": "P(p) is true. For all x, if P(x) then Q(x). For all x, if Q(x) then R(x). The record for object p also says that R(p) is false."
+  },
+  {
+    "id": 161,
+    "original_id": 189,
+    "text": "P(o) is true. For all x, P(x) is equivalent to Q(x). For all x, Q(x) implies R(x). The final atom says not R(o)."
+  },
+  {
+    "id": 162,
+    "original_id": 190,
+    "text": "P(n) holds only if Q(n) holds, and Q(n) holds only if R(n) holds. P(n) is explicitly true. R(n) is explicitly false."
+  },
+  {
+    "id": 163,
+    "original_id": 191,
+    "text": "R(m, b) holds. For every x and y, if R(x,y) holds, then S(y,x) holds. The same example states that S(b,m) does not hold."
+  },
+  {
+    "id": 164,
+    "original_id": 192,
+    "text": "P(l) and Q(l) are both true. For every x, if P(x) and Q(x), then S(x) and T(x). The dataset denies T(l) while leaving S(l) unspecified."
+  },
+  {
+    "id": 165,
+    "original_id": 193,
+    "text": "P(k) is true. For all x, if P(x) then Q(x). For all x, if Q(x) then R(x). The record for object k also says that R(k) is false."
+  },
+  {
+    "id": 166,
+    "original_id": 194,
+    "text": "P(j) is true. For all x, P(x) is equivalent to Q(x). For all x, Q(x) implies R(x). The final atom says not R(j)."
+  },
+  {
+    "id": 167,
+    "original_id": 195,
+    "text": "P(i) holds only if Q(i) holds, and Q(i) holds only if R(i) holds. P(i) is explicitly true. R(i) is explicitly false."
+  },
+  {
+    "id": 168,
+    "original_id": 196,
+    "text": "R(h, b) holds. For every x and y, if R(x,y) holds, then S(y,x) holds. The same example states that S(b,h) does not hold."
+  },
+  {
+    "id": 169,
+    "original_id": 197,
+    "text": "P(g) and Q(g) are both true. For every x, if P(x) and Q(x), then S(x) and T(x). The dataset denies T(g) while leaving S(g) unspecified."
+  },
+  {
+    "id": 170,
+    "original_id": 198,
+    "text": "P(f) is true. For all x, if P(x) then Q(x). For all x, if Q(x) then R(x). The record for object f also says that R(f) is false."
+  },
+  {
+    "id": 171,
+    "original_id": 199,
+    "text": "P(e) is true. For all x, P(x) is equivalent to Q(x). For all x, Q(x) implies R(x). The final atom says not R(e)."
+  },
+  {
+    "id": 172,
+    "original_id": 200,
+    "text": "P(d) holds only if Q(d) holds, and Q(d) holds only if R(d) holds. P(d) is explicitly true. R(d) is explicitly false."
+  },
+  {
+    "id": 173,
+    "original_id": 201,
+    "text": "R(c, b) holds. For every x and y, if R(x,y) holds, then S(y,x) holds. The same example states that S(b,c) does not hold."
+  },
+  {
+    "id": 174,
+    "original_id": 202,
+    "text": "P(b) and Q(b) are both true. For every x, if P(x) and Q(x), then S(x) and T(x). The dataset denies T(b) while leaving S(b) unspecified."
+  },
+  {
+    "id": 175,
+    "original_id": 203,
+    "text": "P(a) is true. For all x, if P(x) then Q(x). For all x, if Q(x) then R(x). The record for object a also says that R(a) is false."
+  },
+  {
+    "id": 176,
+    "original_id": 204,
+    "text": "The robot carries the box. A robot that carries a box must move that box. The robot does not move the box."
+  },
+  {
+    "id": 177,
+    "original_id": 205,
+    "text": "Adam knows Yara. Yara knows Noah. If someone knows a person who knows a third person, then the first person can contact the third person. Adam cannot contact Noah."
+  },
+  {
+    "id": 178,
+    "original_id": 206,
+    "text": "The bird spots the worm. If the bird spots something and that thing is edible, then the bird eats it. The worm is edible. The bird does not eat the worm."
+  },
+  {
+    "id": 179,
+    "original_id": 207,
+    "text": "The owner inspects the house, and the house is old. Old houses inspected by the owner must be fixed by the owner. The owner does not fix the house."
+  },
+  {
+    "id": 180,
+    "original_id": 208,
+    "text": "The driver repairs the car. If the driver repairs the car, then the driver can drive the car. The driver cannot drive the car."
+  },
+  {
+    "id": 181,
+    "original_id": 209,
+    "text": "The engineer tests the system if and only if the system is ready. The engineer tests the system. The system is not ready."
+  },
+  {
+    "id": 182,
+    "original_id": 210,
+    "text": "The lion tracks the zebra. Anything tracked by the lion becomes alert. The zebra is not alert."
+  },
+  {
+    "id": 183,
+    "original_id": 211,
+    "text": "Mira supports Omar. Omar supports Sara. Support is transitive in this example: if X supports Y and Y supports Z, then X supports Z. Mira does not support Sara."
+  },
+  {
+    "id": 184,
+    "original_id": 212,
+    "text": "Leo owns the car. The car is fast. Fast cars owned by Leo make Leo proud. Leo is not proud."
+  },
+  {
+    "id": 185,
+    "original_id": 213,
+    "text": "The cat sees the mouse. Whatever the cat sees, the cat chases. The mouse is small and fast, but the cat does not chase the mouse."
+  },
+  {
+    "id": 186,
+    "original_id": 214,
+    "text": "The researcher uses the dataset. Any dataset used by the researcher is validated by the researcher. The dataset is not validated by the researcher."
+  },
+  {
+    "id": 187,
+    "original_id": 215,
+    "text": "The buyer holds the ticket. Holding a valid ticket is sufficient for entering the hall. The ticket is valid. The buyer does not enter the hall."
+  },
+  {
+    "id": 188,
+    "original_id": 216,
+    "text": "The chef prepares the meal. Prepared meals are served by the chef. The meal is not served by the chef."
+  },
+  {
+    "id": 189,
+    "original_id": 217,
+    "text": "The guard watches the door. If the guard watches a door, then the guard locks that door. The guard does not lock the door."
+  },
+  {
+    "id": 190,
+    "original_id": 218,
+    "text": "Nora emails Sam. Every person whom Nora emails receives a reply. Sam does not receive a reply, even though the text adds that Sam is usually quick."
+  },
+  {
+    "id": 191,
+    "original_id": 219,
+    "text": "The doctor treats the patient only if the patient is registered. The doctor treats the patient. It is not true that the patient is registered."
+  },
+  {
+    "id": 192,
+    "original_id": 220,
+    "text": "The teacher guides the student. Anyone guided by the teacher passes the course, unless the guidance is cancelled; here the guidance is not cancelled. The student does not pass the course."
+  },
+  {
+    "id": 193,
+    "original_id": 221,
+    "text": "Dave helps Erin, and Erin is hardworking. If Dave helps a hardworking person, then that person succeeds. The text says that Erin does not succeed."
+  },
+  {
+    "id": 194,
+    "original_id": 222,
+    "text": "Fiona sees the ball, and the ball is red. If Fiona sees a red ball, then Fiona catches the ball. The final statement says that Fiona does not catch the ball."
+  },
+  {
+    "id": 195,
+    "original_id": 223,
+    "text": "The tiger likes the cow if and only if the cow likes the tiger. The tiger likes the cow. The cow does not like the tiger."
+  },
+  {
+    "id": 196,
+    "original_id": 224,
+    "text": "Alice helps Bob. Bob helps Charlie. If X helps Y and Y helps Z, then X helps Z. The report says that Alice does not help Charlie."
+  },
+  {
+    "id": 197,
+    "original_id": 225,
+    "text": "The fox chases the rabbit. The rabbit chases the mouse. Anything that chases something also chases what that thing chases. The fox does not chase the mouse."
+  },
+  {
+    "id": 198,
+    "original_id": 226,
+    "text": "Max owns the book, and the book is rare. Every rare object owned by Max must be protected by Max. The last sentence says that Max does not protect the book."
+  },
+  {
+    "id": 199,
+    "original_id": 227,
+    "text": "Alice likes Bob. Whenever Alice likes someone, that person becomes happy. Bob is mentioned as tall and patient, but the example explicitly states that Bob is not happy."
+  },
+  {
+    "id": 200,
+    "original_id": 228,
+    "text": "The dog chases the cat. The rule says that anything chased by the dog fears the dog. The cat is also described as small and quiet, but the final fact says that the cat does not fear the dog."
+  },
+  {
+    "id": 201,
+    "original_id": 229,
+    "text": "Sara is polite and liked, although this is written as one compressed description rather than two simple sentences. The rule says that polite-liked cases are always invited. The final statement is that Sara fails to be invited."
+  },
+  {
+    "id": 202,
+    "original_id": 230,
+    "text": "It is not true that Leo is not trained. In other words, the text affirms Leo's trained status. All trained things are skilled, and all skilled things are hired. The same paragraph later denies that Leo is hired."
+  },
+  {
+    "id": 203,
+    "original_id": 231,
+    "text": "The summary line says: 'Mira: clean, safe, not approved.' Below it, the rule line says: 'Rule - anything that is both clean and safe is approved.'"
+  },
+  {
+    "id": 204,
+    "original_id": 232,
+    "text": "Because Sam is wise, and because wise things become careful, Sam should become careful. The document then adds that every careful thing is safe. Despite that reasoning being embedded in prose, the document ends with: Sam is not safe."
+  },
+  {
+    "id": 205,
+    "original_id": 233,
+    "text": "Nora, who is both warm and comfortable, is described in a side note as unrelated to the main rule. Still, the main rule says that anyone with both properties must be relaxed. The last clause says that Nora is not relaxed."
+  },
+  {
+    "id": 206,
+    "original_id": 234,
+    "text": "Omar is active and fit, although this is written as one compressed description rather than two simple sentences. The rule says that active-fit cases are always healthy. The final statement is that Omar fails to be healthy."
+  },
+  {
+    "id": 207,
+    "original_id": 235,
+    "text": "It is not true that Lina is not silent. In other words, the text affirms Lina's silent status. All silent things are calm, and all calm things are stable. The same paragraph later denies that Lina is stable."
+  },
+  {
+    "id": 208,
+    "original_id": 236,
+    "text": "The summary line says: 'Hana: loyal, trusted, not protected.' Below it, the rule line says: 'Rule - anything that is both loyal and trusted is protected.' The abbreviation is intentional and should be read as ordinary facts."
+  },
+  {
+    "id": 209,
+    "original_id": 237,
+    "text": "Because Gary is bright, and because bright things become visible, Gary should become visible. The document then adds that every visible thing is noticed. Despite that reasoning being embedded in prose, the document ends with: Gary is not noticed."
+  },
+  {
+    "id": 210,
+    "original_id": 238,
+    "text": "Erin, who is both alert and careful, is described in a side note as unrelated to the main rule. Still, the main rule says that anyone with both properties must be safe. The last clause says that Erin is not safe."
+  },
+  {
+    "id": 211,
+    "original_id": 239,
+    "text": "Dave is organized and efficient, although this is written as one compressed description rather than two simple sentences. The rule says that organized-efficient cases are always productive. The final statement is that Dave fails to be productive."
+  },
+  {
+    "id": 212,
+    "original_id": 240,
+    "text": "It is not true that Fiona is not curious. In other words, the text affirms Fiona's curious status. All curious things are informed, and all informed things are ready. The same paragraph later denies that Fiona is ready."
+  },
+  {
+    "id": 213,
+    "original_id": 241,
+    "text": "The summary line says: 'Max: honest, trusted, not accepted.' Below it, the rule line says: 'Rule - anything that is both honest and trusted is accepted.' The abbreviation is intentional and should be read as ordinary facts."
+  },
+  {
+    "id": 214,
+    "original_id": 242,
+    "text": "Because Alice is rough, and because rough things become durable, Alice should become durable. The document then adds that every durable thing is useful. Despite that reasoning being embedded in prose, the document ends with: Alice is not useful."
+  },
+  {
+    "id": 215,
+    "original_id": 243,
+    "text": "Bob, who is both green and fresh, is described in a side note as unrelated to the main rule. Still, the main rule says that anyone with both properties must be alive. The last clause says that Bob is not alive."
+  },
+  {
+    "id": 216,
+    "original_id": 244,
+    "text": "Jon is careful and safe, although this is written as one compressed description rather than two simple sentences. The rule says that careful-safe cases are always trusted. The final statement is that Jon fails to be trusted."
+  },
+  {
+    "id": 217,
+    "original_id": 245,
+    "text": "It is not true that Tara is not patient. In other words, the text affirms Tara's patient status. All patient things are focused, and all focused things are successful. The same paragraph later denies that Tara is successful."
+  },
+  {
+    "id": 218,
+    "original_id": 246,
+    "text": "The summary line says: 'Rami: gentle, calm, not peaceful.' Below it, the rule line says: 'Rule - anything that is both gentle and calm is peaceful."
+  },
+  {
+    "id": 219,
+    "original_id": 247,
+    "text": "Because Evan is round, and because round things become smooth, Evan should become smooth. The document then adds that every smooth thing is shiny. Despite that reasoning being embedded in prose, the document ends with: Evan is not shiny."
+  },
+  {
+    "id": 220,
+    "original_id": 248,
+    "text": "Mila, who is both young and energetic, is described in a side note as unrelated to the main rule. Still, the main rule says that anyone with both properties must be fast. The last clause says that Mila is not fast."
+  },
+  {
+    "id": 221,
+    "original_id": 249,
+    "text": "Zain is furry and warm, although this is written as one compressed description rather than two simple sentences. The rule says that furry-warm cases are always comfortable. The final statement is that Zain fails to be comfortable."
+  },
+  {
+    "id": 222,
+    "original_id": 250,
+    "text": "It is not true that Iris is not blue. In other words, the text affirms Iris's blue status. All blue things are cold, and all cold things are quiet. The same paragraph later denies that Iris is quiet."
+  },
+  {
+    "id": 223,
+    "original_id": 251,
+    "text": "The summary line says: 'Noah: tall, strong, not heavy.' Below it, the rule line says: 'Rule - anything that is both tall and strong is heavy.' The abbreviation is intentional and should be read as ordinary facts."
+  },
+  {
+    "id": 224,
+    "original_id": 252,
+    "text": "Because Yara is smart, and because smart things become brave, Yara should become brave. The document then adds that every brave thing is respected. Despite that reasoning being embedded in prose, the document ends with: Yara is not respected."
+  },
+  {
+    "id": 225,
+    "original_id": 253,
+    "text": "Adam, who is both kind and happy, is described in a side note as unrelated to the main rule. Still, the main rule says that anyone with both properties must be calm. The last clause says that Adam is not calm."
+  },
+  {
+    "id": 226,
+    "original_id": 254,
+    "text": "If Omar is polite, then Omar is liked. If Omar is liked, then Omar is invited. If Omar is invited, then Omar is tall. Omar is polite. The text closes by saying that Omar is not tall."
+  },
+  {
+    "id": 227,
+    "original_id": 255,
+    "text": "Lina is trained. Anything trained is skilled, and anything skilled is trained, so the two properties form a small cycle. Anything skilled is hired. The final line says Lina is not hired."
+  },
+  {
+    "id": 228,
+    "original_id": 256,
+    "text": "If Hana is both clean and safe, then Hana is approved or kind. Hana is clean and Hana is safe. The ending rules explicitly denies that Hana is approved and kind."
+  },
+  {
+    "id": 229,
+    "original_id": 257,
+    "text": "If Gary is both wise and careful, then Gary is both safe and polite. Gary is wise. Gary is careful. The text accepts that Gary may be polite, but it explicitly denies that Gary is safe."
+  },
+  {
+    "id": 230,
+    "original_id": 258,
+    "text": "If Dave is active, then Dave is fit. If Dave is fit, then Dave is healthy. If Dave is healthy, then Dave is clean. Dave is active. The text closes by excluding that Dave is clean."
+  },
+  {
+    "id": 231,
+    "original_id": 259,
+    "text": "Fiona is silent. Anything silent is calm, and anything calm is silent, so the two properties form a small cycle. Anything calm is stable. The final line says Fiona is not necessarily considered stable."
+  },
+  {
+    "id": 232,
+    "original_id": 260,
+    "text": "If Max is both loyal and trusted, then Max is protected or warm. Max is loyal and Max is trusted. The ending rules out both alternatives: Max is not protected,nor warm."
+  },
+  {
+    "id": 233,
+    "original_id": 261,
+    "text": "If Alice is both bright and visible, then Alice is both noticed and active. Alice is bright. Alice is visible. The text accepts that Alice may be active, but it explicitly denies that Alice is noticed."
+  },
+  {
+    "id": 234,
+    "original_id": 262,
+    "text": "If Bob is alert, then if Bob is careful, Bob is safe. The text separately confirms that Bob is alert and that Bob is careful. After several comments about Bob being silent, the final sentence says Bob is not safe."
+  },
+  {
+    "id": 235,
+    "original_id": 263,
+    "text": "If Jon is organized, then Jon is efficient. If Jon is efficient, then Jon is productive. If Jon is productive, then Jon is loyal. Jon is organized. The text closes by saying that Jon is not loyal."
+  },
+  {
+    "id": 236,
+    "original_id": 264,
+    "text": "Tara is curious. Anything curious is informed, and anything informed is curious, so the two properties form a small cycle. Anything informed is ready. The final line says Tara is not ready."
+  },
+  {
+    "id": 237,
+    "original_id": 265,
+    "text": "If Rami is both honest and trusted, then Rami is accepted or alert. Rami is honest and trusted. The ending rules sayes Rami is not accepted, and Rami is not alert."
+  },
+  {
+    "id": 238,
+    "original_id": 266,
+    "text": "If Evan is both rough and durable, then Evan is both useful and organized. Evan is rough. Evan is durable. The text accepts that Evan may be organized, but it explicitly denies that Evan is useful."
+  },
+  {
+    "id": 239,
+    "original_id": 267,
+    "text": "If Mila is green, then if Mila is fresh, Mila is alive. The text separately confirms that Mila is green and that Mila is fresh. After several comments about Mila being curious, the final sentence says Mila is not alive."
+  },
+  {
+    "id": 240,
+    "original_id": 268,
+    "text": "If Zain is careful, then Zain is safe. If Zain is safe, then Zain is trusted. If Zain is trusted, then Zain is honest. Zain is careful. The text closes by saying that Zain is not honest."
+  },
+  {
+    "id": 241,
+    "original_id": 269,
+    "text": "Iris is patient. Anything patient is focused, and anything focused is patient. Anything focused is successful. The final line says Iris is not successful."
+  },
+  {
+    "id": 242,
+    "original_id": 270,
+    "text": "If Noah is both gentle and calm, then Noah is peaceful or green. Noah is gentle and calm. The ending rules sayes: Noah is not peaceful and not green."
+  },
+  {
+    "id": 243,
+    "original_id": 271,
+    "text": "If Yara is both round and smooth, then Yara is both shiny and careful. Yara is round. Yara is smooth. The text accepts that Yara may be careful, but it explicitly denies that Yara is shiny."
+  },
+  {
+    "id": 244,
+    "original_id": 272,
+    "text": "If Adam is young, then if Adam is energetic, Adam is fast. The text separately confirms that Adam is young and that Adam is energetic. After several comments about Adam being patient, the final sentence says Adam is not fast."
+  },
+  {
+    "id": 245,
+    "original_id": 273,
+    "text": "If Sara is furry, then Sara is warm. If Sara is warm, then Sara is comfortable. If Sara is comfortable, then Sara is gentle. Sara is furry. The text closes by saying that Sara is not gentle."
+  },
+  {
+    "id": 246,
+    "original_id": 274,
+    "text": "Leo is blue. Anything blue is cold, and anything cold is blue. Anything cold is quiet. The final line says Leo is not quiet."
+  },
+  {
+    "id": 247,
+    "original_id": 275,
+    "text": "If Mira is both tall and strong, then Mira is heavy or young. Mira is tall and Mira is strong. The ending rules out both alternatives: Mira is not heavy, and Mira is not young."
+  },
+  {
+    "id": 248,
+    "original_id": 276,
+    "text": "If Sam is both smart and brave, then Sam is both respected and furry. Sam is smart. Sam is brave. The text accepts that Sam may be furry, but it explicitly denies that Sam is respected."
+  },
+  {
+    "id": 249,
+    "original_id": 277,
+    "text": "Every archived report that is signed by Mira is treated as verified. Report A is archived and Mira signed Report A. Some other archived reports are not signed and remain unverified, but Report A is not one of them. The final note says that Report A is not verified."
+  },
+  {
+    "id": 250,
+    "original_id": 278,
+    "text": "No sensor that is both overheated and active may be classified as safe. Sensor K is active, and the maintenance log states that Sensor K is overheated. A different sensor is mentioned as safe for distraction. The last sentence says Sensor K is safe."
+  },
+  {
+    "id": 251,
+    "original_id": 279,
+    "text": "All blue objects are young only in the strict dataset rule, not merely usually young. The vase is blue. The text adds that some blue objects in normal life might be old, but this example uses the strict rule. The vase is then described as not young."
+  },
+  {
+    "id": 252,
+    "original_id": 280,
+    "text": "For every student, being registered is sufficient for being allowed into the exam hall. Lina is registered. It is also stated that not every allowed student passes, which is irrelevant. The final claim says Lina is not allowed into the exam hall."
+  },
+  {
+    "id": 253,
+    "original_id": 281,
+    "text": "Any package that is scanned and sealed must be accepted by the office. Package Q is scanned, and Package Q is sealed. The example later mentions another unsealed package that is rejected. The explicit ending says Package Q is not accepted."
+  },
+  {
+    "id": 254,
+    "original_id": 282,
+    "text": "No green item that is fragile can be moved by the robot. Crate 7 is green and fragile. The text says the robot may move non-fragile green items, but not this one under the rule. The last statement says the robot moves Crate 7."
+  },
+  {
+    "id": 255,
+    "original_id": 283,
+    "text": "Every careful reviewer who checks a file marks that file as complete. Omar is a careful reviewer, and Omar checks File M. The text adds that careless reviewers may skip files. Still, the final sentence says File M is not complete."
+  },
+  {
+    "id": 256,
+    "original_id": 284,
+    "text": "All doors that are locked and monitored are secure. Door B is locked and monitored. Some monitored doors elsewhere are not locked, but that exception does not describe Door B. The report concludes that Door B is not secure."
+  },
+  {
+    "id": 257,
+    "original_id": 285,
+    "text": "No account that is expired may be approved. Account Z is expired. The text separately says that some expired accounts are reviewed again, but review is not approval. The final line says Account Z is approved."
+  },
+  {
+    "id": 258,
+    "original_id": 286,
+    "text": "For each object, if it is red then it is visible, and if it is visible then it is logged. Marker N is red. The text includes a distractor saying that not all logged markers are red. The final claim says Marker N is not logged."
+  },
+  {
+    "id": 259,
+    "original_id": 287,
+    "text": "Every animal that is trained by Sara and calm around children is allowed inside. Rex is trained by Sara and is calm around children. Another dog is only calm but not trained. The final statement says Rex is not allowed inside."
+  },
+  {
+    "id": 260,
+    "original_id": 288,
+    "text": "No document that is both draft-only and public can be valid. Document H is draft-only and public. The text mentions a private draft that is valid, but that is not Document H. The final sentence says Document H is valid."
+  },
+  {
+    "id": 261,
+    "original_id": 289,
+    "text": "All devices that are charged are operational unless they are disabled; in this example, disabled is the only exception. Device R is charged and not disabled. The closing sentence says Device R is not operational."
+  },
+  {
+    "id": 262,
+    "original_id": 290,
+    "text": "Any room cleaned by Nora must be inspected before it is opened. Nora cleaned Room 4. The hallway was opened without inspection, but the hallway is not Room 4. The text ends by saying Room 4 was opened even though Room 4 was not inspected."
+  },
+  {
+    "id": 263,
+    "original_id": 291,
+    "text": "If Alice is approved, then if Alice is assigned, Alice must be scheduled. Alice is approved and Alice is assigned. The text later says Alice is not scheduled."
+  },
+  {
+    "id": 264,
+    "original_id": 292,
+    "text": "If Bob is both trained and certified, then Bob is allowed and insured. Bob is trained and certified. The report accepts that Bob may be insured, but it explicitly says Bob is not allowed."
+  },
+  {
+    "id": 265,
+    "original_id": 293,
+    "text": "If Carla starts the process, the process creates a token. If the token is created, the audit must record the token. Carla starts the process. The audit does not record the token."
+  },
+  {
+    "id": 266,
+    "original_id": 294,
+    "text": "The server is online if and only if the server is reachable. The server is reachable if and only if the server is responding. The server is online. The final status line says the server is not responding."
+  },
+  {
+    "id": 267,
+    "original_id": 295,
+    "text": "If Dana has badge access, then Dana can enter the lab. If Dana can enter the lab, then the door log must contain Dana. Dana has badge access. The door log does not contain Dana."
+  },
+  {
+    "id": 268,
+    "original_id": 296,
+    "text": "If the robot holds the sample and the sample is fragile, then the robot must slow down or release the sample. The robot holds the sample and the sample is fragile. The text states that the robot neither slows down nor releases the sample."
+  },
+  {
+    "id": 269,
+    "original_id": 297,
+    "text": "If Erin sends the request, then if the request is urgent, the manager approves it. Erin sends the request and the request is urgent. The manager does not approve it."
+  },
+  {
+    "id": 270,
+    "original_id": 298,
+    "text": "The alarm being armed implies the camera is active. The camera being active implies recording is enabled. The alarm is armed. Recording is not enabled."
+  },
+  {
+    "id": 271,
+    "original_id": 299,
+    "text": "If Fiona is selected, then Fiona is notified. If Fiona is notified, then Fiona confirms. If Fiona confirms, then Fiona appears on the final list. Fiona is selected, but Fiona does not appear on the final list."
+  },
+  {
+    "id": 272,
+    "original_id": 300,
+    "text": "Gary is eligible exactly when Gary is verified. Gary is verified exactly when Gary has a valid profile. Gary is eligible. The text denies that Gary has a valid profile."
+  },
+  {
+    "id": 273,
+    "original_id": 301,
+    "text": "If the ticket is valid and the gate is open, the passenger may board and the system prints a receipt. The ticket is valid and the gate is open. The system prints a receipt, but the text says the passenger may not board."
+  },
+  {
+    "id": 274,
+    "original_id": 302,
+    "text": "If Hana reviews the paper, the paper is flagged. Flagged papers are checked. Checked papers are archived. Hana reviews the paper. The paper is not archived."
+  },
+  {
+    "id": 275,
+    "original_id": 303,
+    "text": "If the switch is on, then the lamp is powered. If the lamp is powered and the bulb is working, then the lamp is lit. The switch is on and the bulb is working. The lamp is not lit."
+  },
+  {
+    "id": 276,
+    "original_id": 304,
+    "text": "If Jon is calm, then Jon is focused; if Jon is focused, then Jon is calm. This cycle alone is not a contradiction. However, every focused person submits the form, Jon is calm, and Jon does not submit the form."
+  },
+  {
+    "id": 277,
+    "original_id": 305,
+    "text": "According to the short story, the cat has a blue coat. Anything with a blue coat counts as young in this experiment. The same story later insists that the cat is not young."
+  },
+  {
+    "id": 278,
+    "original_id": 306,
+    "text": "The note first says that Tom did finish the required training. In this experiment, anyone who finishes the required training is qualified for the task. A later sentence says Tom is not qualified for the task."
+  },
+  {
+    "id": 279,
+    "original_id": 307,
+    "text": "Mona is described as careful during the inspection. Careful inspectors are always reliable in the rule set. Although the paragraph talks about an unreliable assistant, it finally says Mona is unreliable."
+  },
+  {
+    "id": 280,
+    "original_id": 308,
+    "text": "The warehouse record says Box Seven is sealed. Sealed boxes are automatically approved unless the text says they are damaged, and this text says Box Seven is not damaged. The final line says Box Seven is not approved."
+  },
+  {
+    "id": 281,
+    "original_id": 309,
+    "text": "The medical note says the patient was treated by Doctor Lee. Every patient treated by Doctor Lee receives a follow-up call. The last sentence says the patient did not receive a follow-up call."
+  },
+  {
+    "id": 282,
+    "original_id": 310,
+    "text": "A small story says Nina gave help to Kai. Anyone helped by Nina becomes included in the group. The same story later states that Kai is not included in the group."
+  },
+  {
+    "id": 283,
+    "original_id": 311,
+    "text": "The process log says the robot picked up the package. Whenever the robot picks up a package, the robot scans it before leaving. The paragraph ends by saying the robot left but did not scan the package."
+  },
+  {
+    "id": 284,
+    "original_id": 312,
+    "text": "The form was submitted before noon. Any form submitted before noon is reviewed on the same day. The text adds that some afternoon forms wait until tomorrow. The final claim says this form was not reviewed on the same day."
+  },
+  {
+    "id": 285,
+    "original_id": 313,
+    "text": "Leo is called honest in the witness note. Honest witnesses are trusted by the committee. The note then gives unrelated information about Leo being tired, but ends by saying the committee does not trust Leo."
+  },
+  {
+    "id": 286,
+    "original_id": 314,
+    "text": "The report says the bridge is old and inspected. Any bridge that is old and inspected must be repaired. The closing sentence says the bridge is not repaired."
+  },
+  {
+    "id": 287,
+    "original_id": 315,
+    "text": "The story says Sara unlocked the cabinet and the cabinet contains medicine. If Sara unlocks a cabinet containing medicine, Sara must record that cabinet. The story says Sara did not record the cabinet."
+  },
+  {
+    "id": 288,
+    "original_id": 316,
+    "text": "A classroom note says the teacher guided the student and the guidance was not cancelled. Students guided by the teacher pass when the guidance is not cancelled. The note ends by saying the student did not pass."
+  },
+  {
+    "id": 289,
+    "original_id": 317,
+    "text": "The travel note says the passport is valid and the passenger has a ticket. A passenger with a valid passport and a ticket can board. The final sentence says the passenger cannot board."
+  },
+  {
+    "id": 290,
+    "original_id": 318,
+    "text": "P(a) and Q(a) are true. For every x, if P(x) and Q(x), then R(x) or S(x). The same entry states not R(a) and not S(a)."
+  },
+  {
+    "id": 291,
+    "original_id": 319,
+    "text": "edge(n1,n2) holds and edge(n2,n3) holds. For all x,y,z, edge(x,y) and edge(y,z) imply path(x,z). The dataset explicitly says not path(n1,n3)."
+  },
+  {
+    "id": 292,
+    "original_id": 320,
+    "text": "alpha(obj_7) is asserted together with the schema alpha(z) iff beta(z). A second schema says beta(z) forces gamma(z). Despite these schemas, the final record for obj_7 says gamma(obj_7) is false."
+  },
+  {
+    "id": 293,
+    "original_id": 321,
+    "text": "rel(user_1,file_9) is true. For all x,y, rel(x,y) implies access(x,y). For all x,y, access(x,y) implies logged(x,y). The record says not logged(user_1,file_9)."
+  },
+  {
+    "id": 294,
+    "original_id": 322,
+    "text": "A#3 has state s1. Every entity with state s1 must transition to state s2 before it can be accepted. A#3 is accepted, and the record says A#3 did not transition to state s2."
+  },
+  {
+    "id": 295,
+    "original_id": 323,
+    "text": "node[p] is active and channel[p] is open. If node[x] is active and channel[x] is open, then signal[x] is delivered and stored. The entry denies delivered[p]."
+  },
+  {
+    "id": 296,
+    "original_id": 324,
+    "text": "K(u) holds only if L(u) holds, and L(u) holds only if M(u) holds. K(u) is asserted. M(u) is denied."
+  },
+  {
+    "id": 297,
+    "original_id": 325,
+    "text": "r(a,b) and r(b,c) are both true. The abstract rule says r(x,y) and r(y,z) imply r(x,z). The final line states not r(a,c)."
+  },
+  {
+    "id": 298,
+    "original_id": 326,
+    "text": "tag(item_42,hot) is true. Any item with tag hot receives tag review, and any reviewed item receives tag locked. The entry states that item_42 is not locked."
+  },
+  {
+    "id": 299,
+    "original_id": 327,
+    "text": "P1(obj) is true and P2(obj) is true. The schema rule says P1(x) and P2(x) imply P3(x) and P4(x). The record says not P4(obj)."
+  },
+  {
+    "id": 300,
+    "original_id": 328,
+    "text": "m:ready is asserted for unit m. In this notation, ready -> checked and checked -> released. The same notation gives not released for unit m."
+  },
+  {
+    "id": 301,
+    "original_id": 329,
+    "text": "pair(a,b) is confirmed. For any x,y, pair(x,y) implies mirror(y,x). The final atom says not mirror(b,a)."
+  }
+]
